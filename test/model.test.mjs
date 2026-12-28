@@ -9,13 +9,13 @@ const bird = (p, latin) => by(p).species.find(s => s.latin === latin);
 
 test("sunrise is close to the almanac", () => {
   const near = (id, month, hour) => assert.ok(Math.abs(dawn(by(id), month) - hour) <= 0.5, `${id} ${dawn(by(id), month)}`);
-  near("amazonie", 5, 6.0); near("bialowieza", 5, 4.1); near("kruger", 11, 5.0); near("borneo", 2, 6.2); near("daintree", 6, 6.75);
+  near("amazonia", 5, 6.0); near("bialowieza", 5, 4.1); near("kruger", 11, 5.0); near("borneo", 2, 6.2); near("daintree", 6, 6.75);
 });
 test("the sun is high at noon and low at midnight", () => {
   for (const p of places) assert.ok(sunAltitude(p, 2, 12) > 15 && sunAltitude(p, 2, 0) < -15, p.id);
 });
 test("Poland has summer time, Iceland has not", () => {
-  assert.equal(utcOffset(by("bialowieza"), 5), 2); assert.equal(utcOffset(by("bialowieza"), 11), 1); assert.equal(utcOffset(by("islande"), 5), 0);
+  assert.equal(utcOffset(by("bialowieza"), 5), 2); assert.equal(utcOffset(by("bialowieza"), 11), 1); assert.equal(utcOffset(by("iceland"), 5), 0);
 });
 test("migrants are silent when away", () => {
   for (const h of [0, 6, 12, 22]) {
@@ -46,5 +46,5 @@ test("every sound may be mixed and has its credit", () => {
   for (const s of places.flatMap(p => p.species)) { assert.ok(s.by && s.page.endsWith(String(s.xc))); assert.match(s.licence, /creativecommons\.org/); assert.doesNotMatch(s.licence, /-nd/); }
 });
 test("northern places open in the season of song", () => {
-  for (const id of ["islande", "bialowieza"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
+  for (const id of ["iceland", "bialowieza"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
 });

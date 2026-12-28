@@ -147,7 +147,7 @@ if __name__ == "__main__":
         for s in p["species"]:
             c = s["sound"]
             total += c["bytes"] if c else 0
-            print(f"{s['name']:28}", "local" if s["local"] else "PAYS ", s["seen"], s["timed"],
-                  (f"XC{c['xc']} {c['seconds']}s {c['bytes']/1e6:.1f}Mo {c['licence'][28:45]} {c['kind']} {c['time']}" if c else "AUCUN"),
-                  "mois", max(range(12), key=lambda i: s["month"][i]) + 1, "heure", max(range(24), key=lambda i: s["hour"][i]))
-    print(f"total {total/1e6:.0f} Mo")
+            print(f"{s['name']:28}", "local" if s["local"] else "country", s["seen"], s["timed"],
+                  (f"XC{c['xc']} {c['seconds']}s {c['bytes']/1e6:.1f}MB {c['licence'][28:45]} {c['kind']} {c['time']}" if c else "NONE"),
+                  "month", max(range(12), key=lambda i: s["month"][i]) + 1, "hour", max(range(24), key=lambda i: s["hour"][i]))
+    print(f"total {total/1e6:.0f} MB")

@@ -17,16 +17,16 @@ FILTER = ("silenceremove=start_periods=1:start_threshold=-55dB,atrim=0:40,"
 def build(sid):
     src = next(iter(RAW.glob(sid + ".*")), None)
     if not src:
-        return f"{sid} : son absent"
+        return f"{sid}: sound missing"
     r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-map", "0:a:0", "-map_metadata", "-1",
                         "-af", FILTER, "-ac", "1", "-ar", "44100", "-b:a", "80k", OUT / (sid + ".mp3")],
                        capture_output=True, text=True)
-    return f"{sid} : {r.stderr.strip()[:200]}" if r.returncode else None
+    return f"{sid}: {r.stderr.strip()[:200]}" if r.returncode else None
 
 
 OUT.mkdir(parents=True, exist_ok=True)
 ids = [f"XC{s['xc']}" for p in json.loads((R / "site/data/places.json").read_text()) for s in p["species"]]
 with ThreadPoolExecutor(4) as ex:
     errors = [e for e in ex.map(build, ids) if e]
-print("\n".join(errors) or f"{len(ids)} sons prêts, {sum(f.stat().st_size for f in OUT.glob('*.mp3'))/1e6:.1f} Mo")
+print("\n".join(errors) or f"{len(ids)} sounds ready, {sum(f.stat().st_size for f in OUT.glob('*.mp3'))/1e6:.1f} MB")
 sys.exit(bool(errors))

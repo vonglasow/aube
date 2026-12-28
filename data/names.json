@@ -1,7 +1,7 @@
 {
 "places":{
-"amazonie":{"fr":["Forêt de Manaus","Amazonie, Brésil"],"en":["Manaus forest","Amazonia, Brazil"],"lat":-3.0,"lon":-60.0,"utc":-4},
-"islande":{"fr":["Landes et lacs","Islande"],"en":["Moors and lakes","Iceland"],"lat":65.0,"lon":-18.5,"utc":0},
+"amazonia":{"fr":["Forêt de Manaus","Amazonie, Brésil"],"en":["Manaus forest","Amazonia, Brazil"],"lat":-3.0,"lon":-60.0,"utc":-4},
+"iceland":{"fr":["Landes et lacs","Islande"],"en":["Moors and lakes","Iceland"],"lat":65.0,"lon":-18.5,"utc":0},
 "bialowieza":{"fr":["Forêt de Białowieża","Pologne"],"en":["Białowieża forest","Poland"],"lat":52.75,"lon":23.8,"utc":1,"summer":[4,10]},
 "kruger":{"fr":["Savane du Kruger","Afrique du Sud"],"en":["Kruger savanna","South Africa"],"lat":-24.0,"lon":31.4,"utc":2},
 "daintree":{"fr":["Forêt humide du Queensland","Australie"],"en":["Queensland wet tropics","Australia"],"lat":-16.8,"lon":145.5,"utc":10},

@@ -120,4 +120,4 @@ $("play").onclick = async () => {
 $("dawn").onclick = () => { $("hour").value = dawn(place, +$("month").value); refresh(); };
 $("month").oninput = $("hour").oninput = refresh;
 $("lang").onclick = () => { lang = lang === "fr" ? "en" : "fr"; render(); };
-choose(places.find(p => p.id === "amazonie") ?? places[0]);
+choose(places.find(p => p.id === "amazonia") ?? places[0]);

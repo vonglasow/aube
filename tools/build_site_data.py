@@ -58,6 +58,6 @@ for p in json.loads((R / "data/selection.json").read_text()):
 if len(sys.argv) > 1:
     d = globe(sys.argv[1])
     (R / "site/data/globe.json").write_text(json.dumps(d, separators=(",", ":")))
-    print(len(d) // 2, "points de terre")
+    print(len(d) // 2, "land points")
 (R / "data/downloads.tsv").write_text("".join(
     f"XC{s['sound']['xc']}\t{s['sound']['url']}\n" for p in json.loads((R / "data/selection.json").read_text()) for s in p["species"]))

@@ -1,6 +1,6 @@
 [
  {
-  "id": "amazonie",
+  "id": "amazonia",
   "country": "BR",
   "box": [
    -4.5,
@@ -19,7 +19,7 @@
   ]
  },
  {
-  "id": "islande",
+  "id": "iceland",
   "country": "IS",
   "box": [
    63.3,
