@@ -1,0 +1,116 @@
+[
+ {
+  "id": "amazonie",
+  "country": "BR",
+  "box": [
+   -4.5,
+   -1.5,
+   -61.5,
+   -58.5
+  ],
+  "species": [
+   "Lipaugus vociferans",
+   "Ramphastos tucanus",
+   "Cyphorhinus arada",
+   "Ortalis motmot",
+   "Percnostola rufifrons",
+   "Micrastur gilvicollis",
+   "Myrmothera campanisona"
+  ]
+ },
+ {
+  "id": "islande",
+  "country": "IS",
+  "box": [
+   63.3,
+   66.6,
+   -24.5,
+   -13.5
+  ],
+  "species": [
+   "Turdus iliacus",
+   "Gavia stellata",
+   "Gallinago gallinago",
+   "Pluvialis apricaria",
+   "Cygnus cygnus",
+   "Numenius phaeopus",
+   "Anthus pratensis"
+  ]
+ },
+ {
+  "id": "bialowieza",
+  "country": "PL",
+  "box": [
+   52.2,
+   53.4,
+   22.8,
+   24.6
+  ],
+  "species": [
+   "Luscinia luscinia",
+   "Oriolus oriolus",
+   "Phylloscopus sibillatrix",
+   "Strix aluco",
+   "Crex crex",
+   "Fringilla coelebs",
+   "Ficedula parva"
+  ]
+ },
+ {
+  "id": "kruger",
+  "country": "ZA",
+  "box": [
+   -25.6,
+   -22.3,
+   30.5,
+   32.0
+  ],
+  "species": [
+   "Bostrychia hagedash",
+   "Cossypha heuglini",
+   "Streptopelia capicola",
+   "Halcyon senegalensis",
+   "Corythaixoides concolor",
+   "Trachyphonus vaillantii",
+   "Burhinus vermiculatus"
+  ]
+ },
+ {
+  "id": "daintree",
+  "country": "AU",
+  "box": [
+   -17.8,
+   -15.6,
+   144.8,
+   146.2
+  ],
+  "species": [
+   "Ptilinopus magnificus",
+   "Orthonyx spaldingii",
+   "Megapodius reinwardt",
+   "Oriolus flavocinctus",
+   "Psophodes olivaceus",
+   "Burhinus grallarius",
+   "Pitta versicolor"
+  ]
+ },
+ {
+  "id": "borneo",
+  "country": "MY",
+  "box": [
+   4.3,
+   6.3,
+   116.0,
+   118.6
+  ],
+  "species": [
+   "Buceros rhinoceros",
+   "Copsychus stricklandii",
+   "Psilopogon duvaucelii",
+   "Eurylaimus ochromalus",
+   "Carpococcyx radiceus",
+   "Rollulus rouloul",
+   "Erythropitta ussheri"
+  ]
+ }
+]

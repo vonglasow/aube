@@ -1,0 +1,32 @@
+"""Prepare the recordings for the page: raw/XC*.* -> site/audio/XC*.mp3.
+
+Mono, at most 40 s, rumble and hiss lowered, one common loudness.
+Usage: build_audio.py [raw folder] [output folder]
+"""
+import json, pathlib, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+
+R = pathlib.Path(__file__).resolve().parent.parent
+RAW = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / "raw"
+OUT = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else R / "site/audio"
+FILTER = ("silenceremove=start_periods=1:start_threshold=-55dB,atrim=0:40,"
+          "highpass=f=110,afftdn=nr=12:nf=-40,loudnorm=I=-20:TP=-2:LRA=14,"
+          "afade=t=in:d=0.6,areverse,afade=t=in:d=2,areverse")
+
+
+def build(sid):
+    src = next(iter(RAW.glob(sid + ".*")), None)
+    if not src:
+        return f"{sid} : son absent"
+    r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-map", "0:a:0", "-map_metadata", "-1",
+                        "-af", FILTER, "-ac", "1", "-ar", "44100", "-b:a", "80k", OUT / (sid + ".mp3")],
+                       capture_output=True, text=True)
+    return f"{sid} : {r.stderr.strip()[:200]}" if r.returncode else None
+
+
+OUT.mkdir(parents=True, exist_ok=True)
+ids = [f"XC{s['xc']}" for p in json.loads((R / "site/data/places.json").read_text()) for s in p["species"]]
+with ThreadPoolExecutor(4) as ex:
+    errors = [e for e in ex.map(build, ids) if e]
+print("\n".join(errors) or f"{len(ids)} sons prêts, {sum(f.stat().st_size for f in OUT.glob('*.mp3'))/1e6:.1f} Mo")
+sys.exit(bool(errors))

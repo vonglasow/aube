@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aube</title>
+<meta name="description" content="Écouter un lieu de la Terre, au mois et à l’heure de son choix.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231b2440'/><circle cx='16' cy='22' r='8' fill='%23ffb86b'/><rect y='22' width='32' height='10' fill='%231b2440'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Aube</h1>
+  <p data-t="tagline"></p>
+  <button id="lang" type="button"></button>
+</header>
+<main>
+  <section class="world">
+    <canvas id="globe" role="img"></canvas>
+    <nav id="places"></nav>
+  </section>
+  <section class="listen">
+    <h2 id="place"></h2>
+    <p id="region"></p>
+    <div class="when">
+      <label><span data-t="month"></span><output id="monthOut"></output><input id="month" type="range" min="0" max="11"></label>
+      <label><span data-t="hour"></span><output id="hourOut"></output><input id="hour" type="range" min="0" max="23.75" step="0.25"></label>
+    </div>
+    <div class="actions">
+      <button id="play" type="button" class="main"></button>
+      <button id="dawn" type="button" data-t="dawn"></button>
+    </div>
+    <p id="summary" role="status"></p>
+    <ul id="species"></ul>
+  </section>
+</main>
+<footer>
+  <details><summary data-t="howTitle"></summary><div data-t="how"></div></details>
+  <details><summary data-t="creditsTitle"></summary><p data-t="credits"></p><ul id="credits"></ul></details>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

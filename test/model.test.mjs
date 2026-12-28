@@ -1,0 +1,50 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { AUDIBLE, activity, bestMonth, dawn, pause, position, sunAltitude, utcOffset } from "../site/model.js";
+
+const places = JSON.parse(readFileSync(new URL("../site/data/places.json", import.meta.url)));
+const by = id => places.find(p => p.id === id);
+const bird = (p, latin) => by(p).species.find(s => s.latin === latin);
+
+test("sunrise is close to the almanac", () => {
+  const near = (id, month, hour) => assert.ok(Math.abs(dawn(by(id), month) - hour) <= 0.5, `${id} ${dawn(by(id), month)}`);
+  near("amazonie", 5, 6.0); near("bialowieza", 5, 4.1); near("kruger", 11, 5.0); near("borneo", 2, 6.2); near("daintree", 6, 6.75);
+});
+test("the sun is high at noon and low at midnight", () => {
+  for (const p of places) assert.ok(sunAltitude(p, 2, 12) > 15 && sunAltitude(p, 2, 0) < -15, p.id);
+});
+test("Poland has summer time, Iceland has not", () => {
+  assert.equal(utcOffset(by("bialowieza"), 5), 2); assert.equal(utcOffset(by("bialowieza"), 11), 1); assert.equal(utcOffset(by("islande"), 5), 0);
+});
+test("migrants are silent when away", () => {
+  for (const h of [0, 6, 12, 22]) {
+    assert.ok(activity(bird("bialowieza", "Luscinia luscinia"), 0, h) < AUDIBLE);
+    assert.ok(activity(bird("kruger", "Halcyon senegalensis"), 6, h) < AUDIBLE);
+  }
+});
+test("the owl prefers night, the oriole prefers day", () => {
+  const owl = bird("bialowieza", "Strix aluco"), oriole = bird("bialowieza", "Oriolus oriolus");
+  assert.ok(activity(owl, 1, 23) > 2 * activity(owl, 1, 12));
+  assert.ok(activity(oriole, 5, 7) > 2 * activity(oriole, 5, 0));
+});
+test("hours join up at midnight and levels stay in range", () => {
+  for (const s of places.flatMap(p => p.species)) {
+    assert.equal(s.month.length, 12); assert.equal(s.hour.length, 24);
+    assert.ok(Math.abs(activity(s, 4, 23.999) - activity(s, 4, 0)) < 0.01);
+    for (let m = 0; m < 12; m++) for (let h = 0; h < 24; h++) { const a = activity(s, m, h); assert.ok(a >= 0 && a <= 1); }
+  }
+});
+test("each place opens on a dawn with at least three voices", () => {
+  for (const p of places) { const m = bestMonth(p); const n = p.species.filter(s => activity(s, m, dawn(p, m)) >= AUDIBLE).length; assert.ok(n >= 3, `${p.id} ${n}`); }
+});
+test("rare voices wait longer, positions stay in range", () => {
+  assert.ok(pause(0.1, 0.5) > pause(0.9, 0.5));
+  for (let i = 0; i < 7; i++) { const { pan, distance } = position(i, 7); assert.ok(Math.abs(pan) <= 1 && distance > 0 && distance < 1); }
+});
+test("every sound may be mixed and has its credit", () => {
+  for (const s of places.flatMap(p => p.species)) { assert.ok(s.by && s.page.endsWith(String(s.xc))); assert.match(s.licence, /creativecommons\.org/); assert.doesNotMatch(s.licence, /-nd/); }
+});
+test("northern places open in the season of song", () => {
+  for (const id of ["islande", "bialowieza"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
+});
