@@ -25,6 +25,8 @@ redessiner le globe.
 
 ## Sources et droits
 
+- Code : licence [MIT](LICENSE). Elle ne couvre ni les sons de `site/audio/`, ni les
+  données de `data/` et `site/data/`, qui gardent les droits de leurs sources.
 - Sons : [www.xeno-canto.org](https://xeno-canto.org). Chaque auteur est cité
   dans la page. Les sons modifiés et leur mélange restent sous la licence de
   l'original, CC BY-NC-SA 4.0 le plus souvent : pas d'usage commercial.
