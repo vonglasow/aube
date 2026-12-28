@@ -2,7 +2,7 @@
 
 Listen to a place on Earth, in the month and at the hour you choose.
 
-**[Open the page](https://vonglasow.github.io/aube/)**
+**Try it: <https://vonglasow.github.io/aube/>**
 
 "Aube" is French for "dawn". The page is static: no server, no account, no
 tracker. The browser mixes real recordings according to when each species is
