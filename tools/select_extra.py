@@ -3,6 +3,8 @@
 iNaturalist does not rate its sounds, so up to three candidates are kept per
 species; tools/choose_extra.py picks one after the download.
 Reads data/extra_species.json, writes data/extra.json and data/extra_downloads.tsv.
+Places already in data/extra.json are kept as they are, so that their sounds
+do not change; name a place on the command line to search it again.
 """
 import json, re, sys, time
 from collections import Counter
@@ -50,10 +52,12 @@ def candidates(records):
 
 def main():
     names = json.loads((ROOT / "data/names.json").read_text())["places"]
-    out, rows = {}, []
+    known = ROOT / "data/extra.json"
+    out = json.loads(known.read_text()) if known.exists() else {}
+    out = {k: v for k, v in out.items() if k not in sys.argv[1:]}
     for p in json.loads((ROOT / "data/places.json").read_text()):
         wanted = json.loads((ROOT / "data/extra_species.json").read_text()).get(p["id"], [])
-        if not wanted:
+        if not wanted or p["id"] in out:
             continue
         utc = names[p["id"]]["utc"]
         base = dict(datasetKey=INAT, mediaType="Sound", country=p["country"])
@@ -67,15 +71,17 @@ def main():
             wide = slow(scientificName=w["name"], limit=300, **base)["results"]
             seen = months(scientificName=w["name"], **box(p))
             h = hours(wide, utc)
+            if w.get("diurnal"):  # a few records carry a wrong hour, and night effort is low enough to magnify them
+                h = [n if 5 <= i <= 18 else 0 for i, n in enumerate(h)]
             picks = list(candidates(here))[:3]
             out[p["id"]].append({**w, "seen": sum(seen), "timed": sum(h),
                 "month": combine(rate(seen, effort_m[w["group"]], 0.6, 0.05), rate(song_months(wide), effort_s, 0.8, 0.25)),
-                "hour": rate(h, effort_h, 1.2, 0.25), "candidates": picks})
-            rows += [f"{c['ref']}\t{c['url']}\n" for c in picks]
+                "hour": rate(h, effort_h, 1.2, 1.0), "candidates": picks})
             s = out[p["id"]][-1]
             print(f"{w['name']:28} seen {s['seen']} timed {s['timed']} candidates {len(picks)}",
                   "month", s["month"].index(max(s["month"])) + 1, "hour", s["hour"].index(max(s["hour"])))
-    (ROOT / "data/extra.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    rows = [f"{c['ref']}\t{c['url']}\n" for l in out.values() for s in l for c in s["candidates"]]
+    known.write_text(json.dumps(out, ensure_ascii=False, indent=1))
     (ROOT / "data/extra_downloads.tsv").write_text("".join(rows))
 
 

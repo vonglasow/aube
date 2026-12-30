@@ -283,6 +283,62 @@
   "Pteropus conspicillatus": [
    "Renard volant à lunettes",
    "Spectacled Flying Fox"
+  ],
+  "Sclerophrys garmani": [
+   "Crapaud de Garman",
+   "Garman's Toad"
+  ],
+  "Kassina senegalensis": [
+   "Kassina du Sénégal",
+   "Bubbling Kassina"
+  ],
+  "Hyperolius marmoratus": [
+   "Hyperolie marbrée",
+   "Painted Reed Frog"
+  ],
+  "Phrynomantis bifasciatus": [
+   "Grenouille à bandes rouges",
+   "Banded Rubber Frog"
+  ],
+  "Crocuta crocuta": [
+   "Hyène tachetée",
+   "Spotted Hyena"
+  ],
+  "Panthera leo": [
+   "Lion",
+   "Lion"
+  ],
+  "Paraxerus cepapi": [
+   "Écureuil de brousse de Smith",
+   "Smith's Bush Squirrel"
+  ],
+  "Pulchrana glandulosa": [
+   "Grenouille à flancs rugueux",
+   "Rough-sided Frog"
+  ],
+  "Metaphrynella sundana": [
+   "Grenouille des trous d’arbre de Bornéo",
+   "Bornean Tree Hole Frog"
+  ],
+  "Amnirana nicobariensis": [
+   "Grenouille-grillon des Nicobar",
+   "Nicobar Cricket Frog"
+  ],
+  "Megapomponia merula": [
+   "Cigale Megapomponia",
+   "Megapomponia Cicada"
+  ],
+  "Orientopsaltria phaeophila": [
+   "Cigale Orientopsaltria",
+   "Orientopsaltria Cicada"
+  ],
+  "Pseudophyllus hercules": [
+   "Sauterelle Pseudophyllus",
+   "Pseudophyllus Katydid"
+  ],
+  "Hylobates funereus": [
+   "Gibbon du nord de Bornéo",
+   "North Bornean Gibbon"
   ]
  }
 }

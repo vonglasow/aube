@@ -13,7 +13,7 @@ present and when it is heard. The interface is in English and in French.
 You need Python 3, ffmpeg and Node (for the tests).
 
     python3 tools/select_sounds.py       # choose the recordings (GBIF)
-    python3 tools/select_extra.py        # find frogs, cicadas, bats (iNaturalist)
+    python3 tools/select_extra.py        # find the other animals (iNaturalist)
     bash tools/download_sounds.sh        # download the recordings into raw/
     python3 tools/choose_extra.py        # keep the best iNaturalist candidates
     python3 tools/build_site_data.py     # write site/data/places.json

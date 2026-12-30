@@ -1,39 +1,30 @@
 {
  "daintree": [
-  {
-   "name": "Nyctimystes infrafrenatus",
-   "group": "frog"
-  },
-  {
-   "name": "Ranoidea rheocola",
-   "group": "frog",
-   "pick": "IN1621364"
-  },
-  {
-   "name": "Cophixalus ornatus",
-   "group": "frog"
-  },
-  {
-   "name": "Papurana daemeli",
-   "group": "frog",
-   "pick": "IN1416951"
-  },
-  {
-   "name": "Gymnotympana varicolor",
-   "group": "insect"
-  },
-  {
-   "name": "Anapsaltoda pulchra",
-   "group": "insect"
-  },
-  {
-   "name": "Cyclochila virens",
-   "group": "insect"
-  },
-  {
-   "name": "Pteropus conspicillatus",
-   "group": "mammal",
-   "pick": "IN2020904"
-  }
+  {"name": "Nyctimystes infrafrenatus", "group": "frog"},
+  {"name": "Ranoidea rheocola", "group": "frog", "pick": "IN1621364"},
+  {"name": "Cophixalus ornatus", "group": "frog"},
+  {"name": "Papurana daemeli", "group": "frog", "pick": "IN1416951"},
+  {"name": "Gymnotympana varicolor", "group": "insect"},
+  {"name": "Anapsaltoda pulchra", "group": "insect"},
+  {"name": "Cyclochila virens", "group": "insect"},
+  {"name": "Pteropus conspicillatus", "group": "mammal", "pick": "IN2020904"}
+ ],
+ "kruger": [
+  {"name": "Sclerophrys garmani", "group": "frog", "pick": "IN2129788", "gain": 32, "high": 6000},
+  {"name": "Kassina senegalensis", "group": "frog", "pick": "IN1741858", "low": 400, "high": 3000, "gain": 26},
+  {"name": "Hyperolius marmoratus", "group": "frog"},
+  {"name": "Phrynomantis bifasciatus", "group": "frog", "pick": "IN1752242", "gain": 10, "high": 1700},
+  {"name": "Crocuta crocuta", "group": "mammal", "low": 120},
+  {"name": "Panthera leo", "group": "mammal", "low": 60},
+  {"name": "Paraxerus cepapi", "diurnal": true, "group": "mammal", "pick": "IN539266"}
+ ],
+ "borneo": [
+  {"name": "Pulchrana glandulosa", "group": "frog"},
+  {"name": "Metaphrynella sundana", "group": "frog", "high": 1700},
+  {"name": "Amnirana nicobariensis", "group": "frog"},
+  {"name": "Megapomponia merula", "group": "insect", "pick": "IN1794604", "low": 400, "high": 6000},
+  {"name": "Orientopsaltria phaeophila", "group": "insect", "pick": "IN2128771", "high": 7000},
+  {"name": "Pseudophyllus hercules", "group": "insect", "low": 1000, "high": 3500},
+  {"name": "Hylobates funereus", "diurnal": true, "group": "mammal", "low": 300}
  ]
 }

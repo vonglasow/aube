@@ -56,3 +56,12 @@ test("the Queensland night belongs to the frogs", () => {
   const heard = h => by("daintree").species.filter(s => s.group === "frog" && activity(s, 11, h) >= AUDIBLE).length;
   assert.ok(heard(21) >= 3, `night ${heard(21)}`); assert.ok(heard(21) > heard(12), `noon ${heard(12)}`);
 });
+test("each animal keeps its hour", () => {
+  const more = (p, name, m, h, other) => assert.ok(activity(bird(p, name), m, h) > 2 * activity(bird(p, name), m, other), name);
+  more("kruger", "Crocuta crocuta", 6, 22, 12);
+  more("kruger", "Paraxerus cepapi", 11, 11, 23);
+  more("borneo", "Hylobates funereus", 9, 6, 18);
+  more("borneo", "Megapomponia merula", 8, 18, 12);
+  assert.ok(activity(bird("borneo", "Hylobates funereus"), 8, 22) < AUDIBLE);
+  assert.ok(activity(bird("kruger", "Paraxerus cepapi"), 6, 22) < AUDIBLE);
+});
