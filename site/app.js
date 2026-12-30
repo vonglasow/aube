@@ -1,4 +1,4 @@
-import { AUDIBLE, activity, bestMonth, dawn, sunAltitude } from "./model.js";
+import { AUDIBLE, activity, bestMonth, dawn, nightfall, sunAltitude } from "./model.js";
 import { Globe } from "./globe.js";
 import { Mixer } from "./mixer.js";
 import { TEXT } from "./text.js";
@@ -42,6 +42,7 @@ function refresh() {
     row.querySelector(".bar span").style.width = `${now[i] < AUDIBLE ? 0 : Math.round(now[i] * 100)}%`;
     row.querySelector("button").disabled = now[i] < AUDIBLE;
   });
+  $("night").disabled = nightfall(place, m) === null;
   paintSky(sunAltitude(place, m, h));
   if (playing) mixer.setLevels(now);
 }
@@ -72,6 +73,7 @@ function render() {
     const li = document.createElement("li"), who = document.createElement("div"), b = document.createElement("b"), l = document.createElement("i");
     const bar = document.createElement("div"), off = document.createElement("button");
     b.textContent = s[lang]; l.textContent = s.latin; l.lang = "la"; who.append(b, l);
+    if (s.group !== "bird") { const g = document.createElement("span"); g.className = "group"; g.textContent = t.groups[s.group]; who.append(g); }
     bar.className = "bar"; bar.append(document.createElement("span"));
     off.type = "button"; labelMute(off, s);
     off.onclick = () => {
@@ -86,7 +88,7 @@ function render() {
   $("species").replaceChildren(...rows);
   $("credits").replaceChildren(...places.flatMap(p => p.species).map(s => {
     const li = document.createElement("li"), a = document.createElement("a"), c = document.createElement("a");
-    a.href = s.page; a.textContent = `XC${s.xc}`;
+    a.href = s.page; a.textContent = s.ref;
     c.href = s.licence; c.textContent = "CC " + s.licence.split("/").slice(4, 6).join(" ").toUpperCase();
     li.append(`${s[lang]} (${s.latin}), ${s.by}, `, a, ", ", c);
     return li;
@@ -118,6 +120,7 @@ $("play").onclick = async () => {
   render();
 };
 $("dawn").onclick = () => { $("hour").value = dawn(place, +$("month").value); refresh(); };
+$("night").onclick = () => { $("hour").value = nightfall(place, +$("month").value); refresh(); };
 $("month").oninput = $("hour").oninput = refresh;
 $("lang").onclick = () => { lang = lang === "fr" ? "en" : "fr"; render(); };
 choose(places.find(p => p.id === "amazonia") ?? places[0]);

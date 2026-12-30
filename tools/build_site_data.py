@@ -44,14 +44,21 @@ def globe(path, n=11000):
 
 
 names = json.loads((R / "data/names.json").read_text())
+extra, choice = (json.loads(f.read_text()) if f.exists() else {} for f in (R / "data/extra.json", R / "data/extra_choice.json"))
 out = []
 for p in json.loads((R / "data/selection.json").read_text()):
     species = []
     for s in p["species"]:
         c, (fr, en) = s["sound"], names["species"][s["name"]]
         species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": s["hour"],
-                        "seen": s["seen"], "timed": s["timed"], "audio": f"audio/XC{c['xc']}.mp3", "xc": c["xc"],
-                        "by": c["recordist"], "licence": c["licence"], "page": c["page"], "local": s["local"]})
+                        "seen": s["seen"], "timed": s["timed"], "group": "bird", "audio": f"audio/XC{c['xc']}.mp3", "ref": f"XC{c['xc']}",
+                        "by": c["recordist"], "licence": c["licence"], "page": c["page"]})
+    for s in extra.get(p["id"], []):
+        c = next(c for c in s["candidates"] if c["ref"] == choice.get(s["name"], s["candidates"][0]["ref"]))
+        fr, en = names["species"][s["name"]]
+        species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": s["hour"],
+                        "seen": s["seen"], "timed": s["timed"], "group": s["group"], "audio": f"audio/{c['ref']}.mp3",
+                        "ref": c["ref"], "by": c["recordist"], "licence": c["licence"], "page": c["page"]})
     out.append({"id": p["id"], **names["places"][p["id"]], "effort": p["effort"], "species": species})
 (R / "site/data").mkdir(exist_ok=True)
 (R / "site/data/places.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))

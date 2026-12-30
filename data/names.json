@@ -1,15 +1,288 @@
 {
-"places":{
-"amazonia":{"fr":["Forêt de Manaus","Amazonie, Brésil"],"en":["Manaus forest","Amazonia, Brazil"],"lat":-3.0,"lon":-60.0,"utc":-4},
-"iceland":{"fr":["Landes et lacs","Islande"],"en":["Moors and lakes","Iceland"],"lat":65.0,"lon":-18.5,"utc":0},
-"bialowieza":{"fr":["Forêt de Białowieża","Pologne"],"en":["Białowieża forest","Poland"],"lat":52.75,"lon":23.8,"utc":1,"summer":[4,10]},
-"kruger":{"fr":["Savane du Kruger","Afrique du Sud"],"en":["Kruger savanna","South Africa"],"lat":-24.0,"lon":31.4,"utc":2},
-"daintree":{"fr":["Forêt humide du Queensland","Australie"],"en":["Queensland wet tropics","Australia"],"lat":-16.8,"lon":145.5,"utc":10},
-"borneo":{"fr":["Forêt du Sabah","Bornéo, Malaisie"],"en":["Sabah forest","Borneo, Malaysia"],"lat":5.3,"lon":117.3,"utc":8}},
-"species":{
-"Lipaugus vociferans":["Piauhau hurleur","Screaming Piha"],"Ramphastos tucanus":["Toucan à bec rouge","White-throated Toucan"],"Cyphorhinus arada":["Troglodyte arada","Musician Wren"],"Ortalis motmot":["Ortalide motmot","Variable Chachalaca"],"Percnostola rufifrons":["Alapi à tête noire","Black-headed Antbird"],"Micrastur gilvicollis":["Carnifex à gorge cendrée","Lined Forest Falcon"],"Myrmothera campanisona":["Grallaire grand-beffroi","Thrush-like Antpitta"],
-"Turdus iliacus":["Grive mauvis","Redwing"],"Gavia stellata":["Plongeon catmarin","Red-throated Loon"],"Gallinago gallinago":["Bécassine des marais","Common Snipe"],"Pluvialis apricaria":["Pluvier doré","European Golden Plover"],"Cygnus cygnus":["Cygne chanteur","Whooper Swan"],"Numenius phaeopus":["Courlis corlieu","Whimbrel"],"Anthus pratensis":["Pipit farlouse","Meadow Pipit"],
-"Luscinia luscinia":["Rossignol progné","Thrush Nightingale"],"Oriolus oriolus":["Loriot d’Europe","Eurasian Golden Oriole"],"Phylloscopus sibillatrix":["Pouillot siffleur","Wood Warbler"],"Strix aluco":["Chouette hulotte","Tawny Owl"],"Crex crex":["Râle des genêts","Corn Crake"],"Fringilla coelebs":["Pinson des arbres","Common Chaffinch"],"Ficedula parva":["Gobemouche nain","Red-breasted Flycatcher"],
-"Bostrychia hagedash":["Ibis hagedash","Hadada Ibis"],"Cossypha heuglini":["Cossyphe de Heuglin","White-browed Robin-Chat"],"Streptopelia capicola":["Tourterelle du Cap","Ring-necked Dove"],"Halcyon senegalensis":["Martin-chasseur du Sénégal","Woodland Kingfisher"],"Corythaixoides concolor":["Touraco concolore","Grey Go-away-bird"],"Trachyphonus vaillantii":["Barbican promépic","Crested Barbet"],"Burhinus vermiculatus":["Œdicnème vermiculé","Water Thick-knee"],
-"Ptilinopus magnificus":["Ptilope magnifique","Wompoo Fruit Dove"],"Orthonyx spaldingii":["Orthonyx de Spalding","Chowchilla"],"Megapodius reinwardt":["Mégapode de Reinwardt","Orange-footed Scrubfowl"],"Oriolus flavocinctus":["Loriot verdâtre","Green Oriole"],"Psophodes olivaceus":["Psophode à tête noire","Eastern Whipbird"],"Burhinus grallarius":["Œdicnème bridé","Bush Stone-curlew"],"Pitta versicolor":["Brève versicolore","Noisy Pitta"],
-"Buceros rhinoceros":["Calao rhinocéros","Rhinoceros Hornbill"],"Copsychus stricklandii":["Shama de Strickland","White-crowned Shama"],"Psilopogon duvaucelii":["Barbu à oreillons noirs","Black-eared Barbet"],"Eurylaimus ochromalus":["Eurylaime à capuchon","Black-and-yellow Broadbill"],"Carpococcyx radiceus":["Calobate de Bornéo","Bornean Ground Cuckoo"],"Rollulus rouloul":["Rouloul couronné","Crested Partridge"],"Erythropitta ussheri":["Brève d’Ussher","Black-crowned Pitta"]}}
+ "places": {
+  "amazonia": {
+   "fr": [
+    "Forêt de Manaus",
+    "Amazonie, Brésil"
+   ],
+   "en": [
+    "Manaus forest",
+    "Amazonia, Brazil"
+   ],
+   "lat": -3.0,
+   "lon": -60.0,
+   "utc": -4
+  },
+  "iceland": {
+   "fr": [
+    "Landes et lacs",
+    "Islande"
+   ],
+   "en": [
+    "Moors and lakes",
+    "Iceland"
+   ],
+   "lat": 65.0,
+   "lon": -18.5,
+   "utc": 0
+  },
+  "bialowieza": {
+   "fr": [
+    "Forêt de Białowieża",
+    "Pologne"
+   ],
+   "en": [
+    "Białowieża forest",
+    "Poland"
+   ],
+   "lat": 52.75,
+   "lon": 23.8,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ]
+  },
+  "kruger": {
+   "fr": [
+    "Savane du Kruger",
+    "Afrique du Sud"
+   ],
+   "en": [
+    "Kruger savanna",
+    "South Africa"
+   ],
+   "lat": -24.0,
+   "lon": 31.4,
+   "utc": 2
+  },
+  "daintree": {
+   "fr": [
+    "Forêt humide du Queensland",
+    "Australie"
+   ],
+   "en": [
+    "Queensland wet tropics",
+    "Australia"
+   ],
+   "lat": -16.8,
+   "lon": 145.5,
+   "utc": 10
+  },
+  "borneo": {
+   "fr": [
+    "Forêt du Sabah",
+    "Bornéo, Malaisie"
+   ],
+   "en": [
+    "Sabah forest",
+    "Borneo, Malaysia"
+   ],
+   "lat": 5.3,
+   "lon": 117.3,
+   "utc": 8
+  }
+ },
+ "species": {
+  "Lipaugus vociferans": [
+   "Piauhau hurleur",
+   "Screaming Piha"
+  ],
+  "Ramphastos tucanus": [
+   "Toucan à bec rouge",
+   "White-throated Toucan"
+  ],
+  "Cyphorhinus arada": [
+   "Troglodyte arada",
+   "Musician Wren"
+  ],
+  "Ortalis motmot": [
+   "Ortalide motmot",
+   "Variable Chachalaca"
+  ],
+  "Percnostola rufifrons": [
+   "Alapi à tête noire",
+   "Black-headed Antbird"
+  ],
+  "Micrastur gilvicollis": [
+   "Carnifex à gorge cendrée",
+   "Lined Forest Falcon"
+  ],
+  "Myrmothera campanisona": [
+   "Grallaire grand-beffroi",
+   "Thrush-like Antpitta"
+  ],
+  "Turdus iliacus": [
+   "Grive mauvis",
+   "Redwing"
+  ],
+  "Gavia stellata": [
+   "Plongeon catmarin",
+   "Red-throated Loon"
+  ],
+  "Gallinago gallinago": [
+   "Bécassine des marais",
+   "Common Snipe"
+  ],
+  "Pluvialis apricaria": [
+   "Pluvier doré",
+   "European Golden Plover"
+  ],
+  "Cygnus cygnus": [
+   "Cygne chanteur",
+   "Whooper Swan"
+  ],
+  "Numenius phaeopus": [
+   "Courlis corlieu",
+   "Whimbrel"
+  ],
+  "Anthus pratensis": [
+   "Pipit farlouse",
+   "Meadow Pipit"
+  ],
+  "Luscinia luscinia": [
+   "Rossignol progné",
+   "Thrush Nightingale"
+  ],
+  "Oriolus oriolus": [
+   "Loriot d’Europe",
+   "Eurasian Golden Oriole"
+  ],
+  "Phylloscopus sibillatrix": [
+   "Pouillot siffleur",
+   "Wood Warbler"
+  ],
+  "Strix aluco": [
+   "Chouette hulotte",
+   "Tawny Owl"
+  ],
+  "Crex crex": [
+   "Râle des genêts",
+   "Corn Crake"
+  ],
+  "Fringilla coelebs": [
+   "Pinson des arbres",
+   "Common Chaffinch"
+  ],
+  "Ficedula parva": [
+   "Gobemouche nain",
+   "Red-breasted Flycatcher"
+  ],
+  "Bostrychia hagedash": [
+   "Ibis hagedash",
+   "Hadada Ibis"
+  ],
+  "Cossypha heuglini": [
+   "Cossyphe de Heuglin",
+   "White-browed Robin-Chat"
+  ],
+  "Streptopelia capicola": [
+   "Tourterelle du Cap",
+   "Ring-necked Dove"
+  ],
+  "Halcyon senegalensis": [
+   "Martin-chasseur du Sénégal",
+   "Woodland Kingfisher"
+  ],
+  "Corythaixoides concolor": [
+   "Touraco concolore",
+   "Grey Go-away-bird"
+  ],
+  "Trachyphonus vaillantii": [
+   "Barbican promépic",
+   "Crested Barbet"
+  ],
+  "Burhinus vermiculatus": [
+   "Œdicnème vermiculé",
+   "Water Thick-knee"
+  ],
+  "Ptilinopus magnificus": [
+   "Ptilope magnifique",
+   "Wompoo Fruit Dove"
+  ],
+  "Orthonyx spaldingii": [
+   "Orthonyx de Spalding",
+   "Chowchilla"
+  ],
+  "Megapodius reinwardt": [
+   "Mégapode de Reinwardt",
+   "Orange-footed Scrubfowl"
+  ],
+  "Oriolus flavocinctus": [
+   "Loriot verdâtre",
+   "Green Oriole"
+  ],
+  "Psophodes olivaceus": [
+   "Psophode à tête noire",
+   "Eastern Whipbird"
+  ],
+  "Burhinus grallarius": [
+   "Œdicnème bridé",
+   "Bush Stone-curlew"
+  ],
+  "Pitta versicolor": [
+   "Brève versicolore",
+   "Noisy Pitta"
+  ],
+  "Buceros rhinoceros": [
+   "Calao rhinocéros",
+   "Rhinoceros Hornbill"
+  ],
+  "Copsychus stricklandii": [
+   "Shama de Strickland",
+   "White-crowned Shama"
+  ],
+  "Psilopogon duvaucelii": [
+   "Barbu à oreillons noirs",
+   "Black-eared Barbet"
+  ],
+  "Eurylaimus ochromalus": [
+   "Eurylaime à capuchon",
+   "Black-and-yellow Broadbill"
+  ],
+  "Carpococcyx radiceus": [
+   "Calobate de Bornéo",
+   "Bornean Ground Cuckoo"
+  ],
+  "Rollulus rouloul": [
+   "Rouloul couronné",
+   "Crested Partridge"
+  ],
+  "Erythropitta ussheri": [
+   "Brève d’Ussher",
+   "Black-crowned Pitta"
+  ],
+  "Nyctimystes infrafrenatus": [
+   "Rainette à lèvres blanches",
+   "White-lipped Tree Frog"
+  ],
+  "Ranoidea rheocola": [
+   "Rainette des brumes",
+   "Common Mistfrog"
+  ],
+  "Cophixalus ornatus": [
+   "Grenouille ornée des nurseries",
+   "Ornate Nursery Frog"
+  ],
+  "Papurana daemeli": [
+   "Grenouille des bois d’Australie",
+   "Australian Wood Frog"
+  ],
+  "Gymnotympana varicolor": [
+   "Cigale à ventre rouge",
+   "Red Belly Cicada"
+  ],
+  "Anapsaltoda pulchra": [
+   "Cigale empereur doré",
+   "Golden Emperor Cicada"
+  ],
+  "Cyclochila virens": [
+   "Cigale verte du Nord",
+   "Northern Greengrocer Cicada"
+  ],
+  "Pteropus conspicillatus": [
+   "Renard volant à lunettes",
+   "Spectacled Flying Fox"
+  ]
+ }
+}

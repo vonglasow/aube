@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { AUDIBLE, activity, bestMonth, dawn, pause, position, sunAltitude, utcOffset } from "../site/model.js";
+import { AUDIBLE, activity, bestMonth, dawn, nightfall, pause, position, sunAltitude, utcOffset } from "../site/model.js";
 
 const places = JSON.parse(readFileSync(new URL("../site/data/places.json", import.meta.url)));
 const by = id => places.find(p => p.id === id);
@@ -43,8 +43,16 @@ test("rare voices wait longer, positions stay in range", () => {
   for (let i = 0; i < 7; i++) { const { pan, distance } = position(i, 7); assert.ok(Math.abs(pan) <= 1 && distance > 0 && distance < 1); }
 });
 test("every sound may be mixed and has its credit", () => {
-  for (const s of places.flatMap(p => p.species)) { assert.ok(s.by && s.page.endsWith(String(s.xc))); assert.match(s.licence, /creativecommons\.org/); assert.doesNotMatch(s.licence, /-nd/); }
+  for (const s of places.flatMap(p => p.species)) { assert.ok(s.by && s.page.startsWith("https://") && /^(XC|IN)\d+$/.test(s.ref)); assert.match(s.licence, /creativecommons\.org/); assert.doesNotMatch(s.licence, /-nd/); }
 });
 test("northern places open in the season of song", () => {
   for (const id of ["iceland", "bialowieza"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
+});
+test("nightfall comes one hour after sunset", () => {
+  assert.ok(Math.abs(nightfall(by("daintree"), 11) - 19.75) <= 0.5, String(nightfall(by("daintree"), 11)));
+  assert.ok(nightfall(by("bialowieza"), 5) > 21);
+});
+test("the Queensland night belongs to the frogs", () => {
+  const heard = h => by("daintree").species.filter(s => s.group === "frog" && activity(s, 11, h) >= AUDIBLE).length;
+  assert.ok(heard(21) >= 3, `night ${heard(21)}`); assert.ok(heard(21) > heard(12), `noon ${heard(12)}`);
 });

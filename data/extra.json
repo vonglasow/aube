@@ -1,0 +1,580 @@
+{
+ "daintree": [
+  {
+   "name": "Nyctimystes infrafrenatus",
+   "group": "frog",
+   "seen": 5370,
+   "timed": 30,
+   "month": [
+    0.781,
+    0.463,
+    0.317,
+    0.193,
+    0.061,
+    0.0,
+    0.094,
+    0.266,
+    0.459,
+    0.678,
+    0.947,
+    1.0
+   ],
+   "hour": [
+    0.089,
+    0.014,
+    0.003,
+    0.018,
+    0.078,
+    0.155,
+    0.188,
+    0.195,
+    0.189,
+    0.133,
+    0.058,
+    0.015,
+    0.002,
+    0.001,
+    0.005,
+    0.035,
+    0.157,
+    0.448,
+    0.82,
+    1.0,
+    0.946,
+    0.813,
+    0.592,
+    0.301
+   ],
+   "candidates": [
+    {
+     "ref": "IN1733613",
+     "url": "https://static.inaturalist.org/sounds/1733613.m4a?1767644458",
+     "page": "https://www.inaturalist.org/observations/333642301",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "herpeteer_tnert",
+     "date": "2026-01-06T06:20:46"
+    },
+    {
+     "ref": "IN1809732",
+     "url": "https://static.inaturalist.org/sounds/1809732.m4a?1773735710",
+     "page": "https://www.inaturalist.org/observations/343445382",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "carrasquiyo",
+     "date": "2026-03-17T18:21:26"
+    },
+    {
+     "ref": "IN2248847",
+     "url": "https://static.inaturalist.org/sounds/2248847.wav?1796269269",
+     "page": "https://www.inaturalist.org/observations/418356411",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "teotwawki67",
+     "date": "2026-11-24T17:55"
+    }
+   ]
+  },
+  {
+   "name": "Ranoidea rheocola",
+   "group": "frog",
+   "seen": 1295,
+   "timed": 17,
+   "month": [
+    0.368,
+    0.414,
+    0.255,
+    0.084,
+    0.028,
+    0.287,
+    0.762,
+    1.0,
+    0.826,
+    0.711,
+    0.392,
+    0.321
+   ],
+   "hour": [
+    0.375,
+    0.097,
+    0.013,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.018,
+    0.095,
+    0.304,
+    0.619,
+    0.898,
+    1.0,
+    0.79
+   ],
+   "candidates": [
+    {
+     "ref": "IN1285071",
+     "url": "https://static.inaturalist.org/sounds/1285071.m4a?1736768274",
+     "page": "https://www.inaturalist.org/observations/258363976",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Jono Dashper",
+     "date": "2025-01-13T22:40"
+    },
+    {
+     "ref": "IN1621364",
+     "url": "https://static.inaturalist.org/sounds/1621364.m4a?1756673084",
+     "page": "https://www.inaturalist.org/observations/310589682",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Graham Armstrong",
+     "date": "2025-08-26"
+    },
+    {
+     "ref": "IN790877",
+     "url": "https://static.inaturalist.org/sounds/790877.m4a?1691833148",
+     "page": "https://www.inaturalist.org/observations/177964502",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "A. Benjamin",
+     "date": "2023-08-12T19:38:25"
+    }
+   ]
+  },
+  {
+   "name": "Cophixalus ornatus",
+   "group": "frog",
+   "seen": 1865,
+   "timed": 11,
+   "month": [
+    0.395,
+    0.288,
+    0.273,
+    0.284,
+    0.169,
+    0.317,
+    0.799,
+    1.0,
+    0.722,
+    0.696,
+    0.812,
+    0.561
+   ],
+   "hour": [
+    0.746,
+    0.446,
+    0.151,
+    0.023,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.017,
+    0.067,
+    0.189,
+    0.439,
+    0.784,
+    1.0,
+    0.951
+   ],
+   "candidates": [
+    {
+     "ref": "IN1745486",
+     "url": "https://static.inaturalist.org/sounds/1745486.m4a?1768801601",
+     "page": "https://www.inaturalist.org/observations/333569771",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Philip Griffin",
+     "date": "2026-01-05T21:53:32"
+    },
+    {
+     "ref": "IN1599815",
+     "url": "https://static.inaturalist.org/sounds/1599815.m4a?1754835408",
+     "page": "https://www.inaturalist.org/observations/305241944",
+     "licence": "http://creativecommons.org/licenses/by/4.0/",
+     "recordist": "Matt B",
+     "date": "2025-08-11T00:13:46"
+    },
+    {
+     "ref": "IN570418",
+     "url": "https://static.inaturalist.org/sounds/570418.m4a?1670310577",
+     "page": "https://www.inaturalist.org/observations/143781132",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Jesse Saofia",
+     "date": "2022-11-28T21:09"
+    }
+   ]
+  },
+  {
+   "name": "Papurana daemeli",
+   "group": "frog",
+   "seen": 1262,
+   "timed": 19,
+   "month": [
+    0.318,
+    0.387,
+    0.554,
+    0.816,
+    0.989,
+    0.763,
+    0.902,
+    1.0,
+    0.798,
+    0.663,
+    0.611,
+    0.491
+   ],
+   "hour": [
+    0.405,
+    0.122,
+    0.019,
+    0.001,
+    0.001,
+    0.007,
+    0.027,
+    0.058,
+    0.071,
+    0.046,
+    0.016,
+    0.005,
+    0.016,
+    0.044,
+    0.068,
+    0.088,
+    0.19,
+    0.443,
+    0.741,
+    0.879,
+    0.911,
+    0.993,
+    1.0,
+    0.781
+   ],
+   "candidates": [
+    {
+     "ref": "IN1802814",
+     "url": "https://static.inaturalist.org/sounds/1802814.m4a?1773312609",
+     "page": "https://www.inaturalist.org/observations/342561906",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Sarah Helfand",
+     "date": "2026-03-12T19:53:55"
+    },
+    {
+     "ref": "IN2239872",
+     "url": "https://static.inaturalist.org/sounds/2239872.wav?1795543182",
+     "page": "https://www.inaturalist.org/observations/416696235",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "teotwawki67",
+     "date": "2026-11-24T18:48:38"
+    },
+    {
+     "ref": "IN1416951",
+     "url": "https://static.inaturalist.org/sounds/1416951.m4a?1745810274",
+     "page": "https://www.inaturalist.org/observations/275316905",
+     "licence": "http://creativecommons.org/licenses/by/4.0/",
+     "recordist": "Suzanne Muzic",
+     "date": "2025-04-26T17:33:25"
+    }
+   ]
+  },
+  {
+   "name": "Gymnotympana varicolor",
+   "group": "insect",
+   "seen": 202,
+   "timed": 26,
+   "month": [
+    1.0,
+    0.552,
+    0.258,
+    0.23,
+    0.094,
+    0.01,
+    0.014,
+    0.107,
+    0.323,
+    0.481,
+    0.457,
+    0.768
+   ],
+   "hour": [
+    0.373,
+    0.135,
+    0.023,
+    0.002,
+    0.001,
+    0.01,
+    0.044,
+    0.124,
+    0.269,
+    0.47,
+    0.639,
+    0.655,
+    0.53,
+    0.392,
+    0.288,
+    0.224,
+    0.327,
+    0.647,
+    0.987,
+    1.0,
+    0.643,
+    0.381,
+    0.427,
+    0.518
+   ],
+   "candidates": [
+    {
+     "ref": "IN1278429",
+     "url": "https://static.inaturalist.org/sounds/1278429.m4a?1735874376",
+     "page": "https://www.inaturalist.org/observations/257193014",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Asaph Whelan",
+     "date": "2025-01-03T12:30:16"
+    },
+    {
+     "ref": "IN1671560",
+     "url": "https://static.inaturalist.org/sounds/1671560.m4a?1760827988",
+     "page": "https://www.inaturalist.org/observations/321718200",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "rosewise",
+     "date": "2025-10-19T08:50:10"
+    },
+    {
+     "ref": "IN1794442",
+     "url": "https://static.inaturalist.org/sounds/1794442.m4a?1772867926",
+     "page": "https://www.inaturalist.org/observations/341642221",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "e0m",
+     "date": "2023-04-20T11:47"
+    }
+   ]
+  },
+  {
+   "name": "Anapsaltoda pulchra",
+   "group": "insect",
+   "seen": 90,
+   "timed": 24,
+   "month": [
+    1.0,
+    0.593,
+    0.172,
+    0.027,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.053,
+    0.318,
+    0.875
+   ],
+   "hour": [
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.026,
+    0.096,
+    0.192,
+    0.249,
+    0.273,
+    0.33,
+    0.467,
+    0.731,
+    1.0,
+    0.981,
+    0.645,
+    0.298,
+    0.112,
+    0.054,
+    0.084,
+    0.13,
+    0.102,
+    0.041,
+    0.009,
+    0.001
+   ],
+   "candidates": [
+    {
+     "ref": "IN1283053",
+     "url": "https://static.inaturalist.org/sounds/1283053.m4a?1736492948",
+     "page": "https://www.inaturalist.org/observations/258014129",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Asaph Whelan",
+     "date": "2025-01-10T13:32:59"
+    },
+    {
+     "ref": "IN1283655",
+     "url": "https://static.inaturalist.org/sounds/1283655.m4a?1736574736",
+     "page": "https://www.inaturalist.org/observations/258103260",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Jono Dashper",
+     "date": "2025-01-10T13:34:36"
+    },
+    {
+     "ref": "IN1720971",
+     "url": "https://static.inaturalist.org/sounds/1720971.mp3?1766284739",
+     "page": "https://www.inaturalist.org/observations/331494675",
+     "licence": "http://creativecommons.org/licenses/by/4.0/",
+     "recordist": "Callum",
+     "date": "2025-12-21T12:25:44"
+    }
+   ]
+  },
+  {
+   "name": "Cyclochila virens",
+   "group": "insect",
+   "seen": 264,
+   "timed": 4,
+   "month": [
+    0.767,
+    0.297,
+    0.037,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.133,
+    0.531,
+    0.911,
+    1.0
+   ],
+   "hour": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.009,
+    0.065,
+    0.283,
+    0.722,
+    1.0,
+    0.71,
+    0.268,
+    0.057,
+    0.007
+   ],
+   "candidates": [
+    {
+     "ref": "IN1282486",
+     "url": "https://static.inaturalist.org/sounds/1282486.m4a?1736414309",
+     "page": "https://www.inaturalist.org/observations/257906699",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Asaph Whelan",
+     "date": "2025-01-09T19:18:13"
+    },
+    {
+     "ref": "IN1250616",
+     "url": "https://static.inaturalist.org/sounds/1250616.m4a?1731574698",
+     "page": "https://www.inaturalist.org/observations/251645778",
+     "licence": "http://creativecommons.org/licenses/by/4.0/",
+     "recordist": "Sockrosma",
+     "date": "2024-11-14T18:57:07"
+    },
+    {
+     "ref": "IN865074",
+     "url": "https://static.inaturalist.org/sounds/865074.m4a?1703582277",
+     "page": "https://www.inaturalist.org/observations/194877234",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Colin Trainor",
+     "date": "2023-12-26T19:16:27"
+    }
+   ]
+  },
+  {
+   "name": "Pteropus conspicillatus",
+   "group": "mammal",
+   "seen": 2108,
+   "timed": 6,
+   "month": [
+    0.06,
+    0.095,
+    0.34,
+    0.746,
+    1.0,
+    0.776,
+    0.748,
+    0.848,
+    0.394,
+    0.249,
+    0.363,
+    0.205
+   ],
+   "hour": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.024,
+    0.104,
+    0.268,
+    0.416,
+    0.477,
+    0.566,
+    0.774,
+    1.0,
+    0.986,
+    0.707,
+    0.359,
+    0.119,
+    0.023,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "candidates": [
+    {
+     "ref": "IN2020904",
+     "url": "https://static.inaturalist.org/sounds/2020904.m4a?1781419860",
+     "page": "https://www.inaturalist.org/observations/371506757",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "raschticky",
+     "date": "2026-06-14T14:51:01"
+    },
+    {
+     "ref": "IN1378670",
+     "url": "https://static.inaturalist.org/sounds/1378670.m4a?1744861653",
+     "page": "https://www.inaturalist.org/observations/270949026",
+     "licence": "http://creativecommons.org/licenses/by/4.0/",
+     "recordist": "Caleb Catto",
+     "date": "2025-04-17T13:45:45"
+    },
+    {
+     "ref": "IN1447382",
+     "url": "https://static.inaturalist.org/sounds/1447382.mp3?1746659577",
+     "page": "https://www.inaturalist.org/observations/279342923",
+     "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "recordist": "Sydneyrallies.xyz",
+     "date": "2025-05-08T09:02:36"
+    }
+   ]
+  }
+ ]
+}

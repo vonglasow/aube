@@ -13,8 +13,10 @@ present and when it is heard. The interface is in English and in French.
 You need Python 3, ffmpeg and Node (for the tests).
 
     python3 tools/select_sounds.py       # choose the recordings (GBIF)
-    python3 tools/build_site_data.py     # write site/data/places.json
+    python3 tools/select_extra.py        # find frogs, cicadas, bats (iNaturalist)
     bash tools/download_sounds.sh        # download the recordings into raw/
+    python3 tools/choose_extra.py        # keep the best iNaturalist candidates
+    python3 tools/build_site_data.py     # write site/data/places.json
     python3 tools/build_audio.py         # prepare site/audio/
     node --test test/                    # check the model
 
@@ -29,8 +31,9 @@ Give `tools/build_site_data.py` a GeoJSON land outline to redraw the globe.
 - Code: [MIT](LICENSE) licence. It covers neither the sounds in `site/audio/`
   nor the data in `data/` and `site/data/`, which keep the terms of their
   sources.
-- Sounds: [www.xeno-canto.org](https://xeno-canto.org). The page credits each
-  author. The modified sounds and their mix stay under the licence of the
+- Sounds: [www.xeno-canto.org](https://xeno-canto.org) for the birds,
+  [iNaturalist](https://www.inaturalist.org) for the others. The page credits
+  each author. The modified sounds and their mix stay under the licence of the
   original, mostly CC BY-NC-SA 4.0: no commercial use.
 - Observations: [GBIF.org](https://www.gbif.org).
 - Land outline: Natural Earth, public domain.

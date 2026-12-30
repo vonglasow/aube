@@ -1,0 +1,39 @@
+{
+ "daintree": [
+  {
+   "name": "Nyctimystes infrafrenatus",
+   "group": "frog"
+  },
+  {
+   "name": "Ranoidea rheocola",
+   "group": "frog",
+   "pick": "IN1621364"
+  },
+  {
+   "name": "Cophixalus ornatus",
+   "group": "frog"
+  },
+  {
+   "name": "Papurana daemeli",
+   "group": "frog",
+   "pick": "IN1416951"
+  },
+  {
+   "name": "Gymnotympana varicolor",
+   "group": "insect"
+  },
+  {
+   "name": "Anapsaltoda pulchra",
+   "group": "insect"
+  },
+  {
+   "name": "Cyclochila virens",
+   "group": "insect"
+  },
+  {
+   "name": "Pteropus conspicillatus",
+   "group": "mammal",
+   "pick": "IN2020904"
+  }
+ ]
+}

@@ -38,6 +38,14 @@ export function dawn(place, month) {
   return low;
 }
 
+/** The clock hour of dark dusk, one hour after sunset, to the quarter; null when the sun stays up or down. */
+export function nightfall(place, month) {
+  for (let q = 48; q < 144; q++) {
+    if (sunAltitude(place, month, q / 4) >= -0.8 && sunAltitude(place, month, (q + 1) / 4) < -0.8) return ((q + 5) / 4) % 24;
+  }
+  return null;
+}
+
 /** The month when the most species are in season, whatever the hour. */
 export function bestMonth(place) {
   const sum = m => place.species.reduce((t, s) => t + s.month[m], 0);

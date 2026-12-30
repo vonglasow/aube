@@ -58,7 +58,8 @@ export class Mixer {
     for (const v of this.voices) {
       v.amount = amounts[v.i];
       const on = v.amount >= AUDIBLE && !v.muted;
-      const gain = on ? Math.sqrt(v.amount) * (1 - 0.7 * v.distance) : 0;
+      const back = v.s.group === "insect" ? 0.45 : 1; // cicadas never stop: keep them behind
+      const gain = on ? back * Math.sqrt(v.amount) * (1 - 0.7 * v.distance) : 0;
       v.level.gain.setTargetAtTime(gain, this.ctx.currentTime, 0.5);
       if (on && !v.active) { v.active = true; this.next(v, Math.random() * (v.i ? 6 : 0.5)); }
       if (!on && v.active) this.hush(v);
