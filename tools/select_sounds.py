@@ -1,8 +1,10 @@
 """Choose one recording per species and compute when each species is heard.
 
 Reads the public GBIF API only. Writes data/selection.json.
+Places already there with the same species are kept, so that their sounds do not
+change; name a place on the command line to search it again.
 """
-import json, math, pathlib, re, time, urllib.error, urllib.parse, urllib.request
+import json, math, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -14,13 +16,13 @@ AVES = 212
 
 
 def get(**params):
-    url = API + urllib.parse.urlencode(params)
-    for attempt in range(5):
+    url = API + urllib.parse.urlencode(params, doseq=True)
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(url, timeout=45) as r:
                 return json.load(r)
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 4:
+            if attempt == 6:
                 raise
             time.sleep(2 ** attempt)
 
@@ -28,6 +30,11 @@ def get(**params):
 def box(place):
     a, b, c, d = place["box"]
     return {"decimalLatitude": f"{a},{b}", "decimalLongitude": f"{c},{d}"}
+
+
+def around(place):
+    """Countries whose recordings tell the hours: "wide" replaces a country with too few of them."""
+    return place.get("wide", place["country"])
 
 
 def months(**params):
@@ -116,7 +123,9 @@ def best(records):
 
 def species(place, name, effort_m, effort_h, effort_s):
     here = get(datasetKey=XC, scientificName=name, mediaType="Sound", limit=300, **box(place))["results"]
-    wide = get(datasetKey=XC, scientificName=name, mediaType="Sound", limit=300, country=place["country"])["results"]
+    wide = get(datasetKey=XC, scientificName=name, mediaType="Sound", limit=300, country=around(place))["results"]
+    if len([r for r in wide if r.get("eventTime")]) < 8:
+        wide = get(datasetKey=XC, scientificName=name, mediaType="Sound", limit=300)["results"]
     near = best(here)
     m = months(scientificName=name, **box(place))
     h = hours(wide)
@@ -128,7 +137,7 @@ def species(place, name, effort_m, effort_h, effort_s):
 def run(place):
     effort_m = months(taxonKey=AVES, **box(place))
     with ThreadPoolExecutor(3) as ex:
-        pages = ex.map(lambda o: get(datasetKey=XC, limit=300, offset=o, country=place["country"])["results"],
+        pages = ex.map(lambda o: get(datasetKey=XC, limit=300, offset=o, country=around(place))["results"],
                        range(0, 1500, 300))
         sample = [r for p in pages for r in p]
         effort_h, effort_s = hours(sample), song_months(sample)
@@ -138,8 +147,12 @@ def run(place):
 
 if __name__ == "__main__":
     places = json.loads((ROOT / "data/places.json").read_text())
-    with ThreadPoolExecutor(3) as ex:
-        out = list(ex.map(run, places))
+    known = ROOT / "data/selection.json"
+    old = {p["id"]: p for p in json.loads(known.read_text())} if known.exists() else {}
+    kept = {p["id"] for p in places if p["id"] in old and p["id"] not in sys.argv[1:]
+            and [s["name"] for s in old[p["id"]]["species"]] == p["species"]}
+    with ThreadPoolExecutor(2) as ex:
+        out = list(ex.map(lambda p: old[p["id"]] if p["id"] in kept else run(p), places))
     (ROOT / "data/selection.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     total = 0
     for p in out:

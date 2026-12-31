@@ -26,5 +26,194 @@
   {"name": "Orientopsaltria phaeophila", "group": "insect", "pick": "IN2128771", "high": 7000},
   {"name": "Pseudophyllus hercules", "group": "insect", "low": 1000, "high": 3500},
   {"name": "Hylobates funereus", "diurnal": true, "group": "mammal", "low": 300}
+ ],
+ "amazonia": [
+  {"name": "Trachycephalus resinifictrix", "group": "frog", "low": 300, "high": 2000, "pick": "IN1167041"},
+  {"name": "Adenomera hylaedactyla", "group": "frog", "low": 3000, "high": 5000, "pick": "IN1617487"},
+  {"name": "Rhinella marina", "group": "frog", "low": 350, "high": 1000, "gain": 20, "pick": "IN1167011"},
+  {"name": "Alouatta seniculus", "group": "mammal", "low": 250, "high": 1500, "pick": "IN1494262"}
+ ],
+ "iceland": [
+
+ ],
+ "bialowieza": [
+  {"name": "Bombina bombina", "group": "frog", "pick": "IN1982460", "low": 400, "high": 1100},
+  {"name": "Ruspolia nitidula", "group": "insect", "low": 8000, "pick": "IN1626470"},
+  {"name": "Oecanthus pellucens", "group": "insect", "low": 2300, "high": 4500, "pick": "IN1626353"},
+  {"name": "Gryllus campestris", "group": "insect", "pick": "IN1919864", "low": 3500},
+  {"name": "Cervus elaphus", "group": "mammal", "pick": "IN2174952", "low": 300, "high": 2500}
+ ],
+ "camargue": [
+  {"name": "Hyla meridionalis", "group": "frog", "low": 800, "high": 5500, "pick": "IN1785325"},
+  {"name": "Pelodytes punctatus", "group": "frog", "pick": "IN2188734", "low": 700, "high": 6000},
+  {"name": "Pelophylax ridibundus", "group": "frog", "low": 600, "pick": "IN1917137"},
+  {"name": "Cicada orni", "group": "insect", "pick": "IN1997478"},
+  {"name": "Natula averni", "group": "insect", "pick": "IN1942308", "low": 4000, "high": 6500},
+  {"name": "Vulpes vulpes", "group": "mammal", "low": 400, "high": 3000, "pick": "IN1762047"}
+ ],
+ "pyrenees": [
+  {"name": "Alytes obstetricans", "group": "frog", "pick": "IN2053101", "low": 900, "high": 1700},
+  {"name": "Pteronemobius heydenii", "group": "insect", "low": 5000, "pick": "IN1844759"},
+  {"name": "Eumodicogryllus bordigalensis", "group": "insect", "low": 4000, "high": 7000, "pick": "IN2217722"},
+  {"name": "Decticus verrucivorus", "group": "insect", "pick": "IN1745711", "low": 3000},
+  {"name": "Marmota marmota", "group": "mammal", "diurnal": true, "pick": "IN2096984", "low": 1200},
+  {"name": "Capreolus capreolus", "group": "mammal", "pick": "IN1583461", "low": 300, "high": 5000}
+ ],
+ "alps": [
+  {"name": "Alytes obstetricans", "group": "frog", "pick": "IN2053101", "low": 900, "high": 1700},
+  {"name": "Tettigonia viridissima", "group": "insect", "pick": "IN498362", "low": 7000},
+  {"name": "Marmota marmota", "group": "mammal", "diurnal": true, "pick": "IN2096984", "low": 1200},
+  {"name": "Capreolus capreolus", "group": "mammal", "pick": "IN1583461", "low": 300, "high": 5000}
+ ],
+ "fontainebleau": [
+  {"name": "Pelophylax lessonae", "group": "frog", "low": 1300, "high": 5500, "pick": "IN647247"},
+  {"name": "Alytes obstetricans", "group": "frog", "pick": "IN2053101", "low": 900, "high": 1700},
+  {"name": "Nemobius sylvestris", "group": "insect", "low": 3400, "high": 5000, "gain": 10, "pick": "IN1613555"},
+  {"name": "Pholidoptera griseoaptera", "group": "insect", "low": 6000, "gain": 15, "pick": "IN1209272"},
+  {"name": "Cervus elaphus", "group": "mammal", "pick": "IN2174952", "low": 300, "high": 2500}
+ ],
+ "brittany": [
+  {"name": "Hyla arborea", "group": "frog", "low": 800, "high": 5500, "pick": "IN1362295"},
+  {"name": "Alytes obstetricans", "group": "frog", "pick": "IN2053101", "low": 900, "high": 1700},
+  {"name": "Gryllus bimaculatus", "group": "insect", "low": 3700, "pick": "IN1489964"},
+  {"name": "Martes martes", "group": "mammal", "low": 2500, "pick": "IN1975021"}
+ ],
+ "corsica": [
+  {"name": "Hyla sarda", "group": "frog", "pick": "IN1451059", "low": 900, "high": 7000},
+  {"name": "Bufotes viridis", "group": "frog", "low": 900, "high": 3500, "pick": "IN2047287"},
+  {"name": "Pelophylax lessonae", "group": "frog", "low": 1300, "high": 5500, "pick": "IN647247"},
+  {"name": "Oecanthus dulcisonans", "group": "insect", "low": 2500, "pick": "IN2188190"},
+  {"name": "Svercus palmetorum", "group": "insect", "pick": "IN1443065", "low": 4000},
+  {"name": "Vulpes vulpes", "group": "mammal", "low": 400, "high": 3000, "pick": "IN1762047"}
+ ],
+ "guiana": [
+  {"name": "Scinax boesemani", "group": "frog", "pick": "IN1899465", "low": 1300, "high": 5500},
+  {"name": "Adenomera andreae", "group": "frog", "pick": "IN1883807", "low": 1800},
+  {"name": "Allobates femoralis", "group": "frog", "pick": "IN1896516", "low": 2700, "high": 4600},
+  {"name": "Dorisiana metcalfi", "group": "insect", "pick": "IN1472219"},
+  {"name": "Eneoptera surinamensis", "group": "insect", "low": 2700, "pick": "IN99816"},
+  {"name": "Alouatta macconnelli", "group": "mammal", "pick": "IN1939081", "low": 250, "high": 1300},
+  {"name": "Saimiri sciureus", "group": "mammal", "pick": "IN1412899", "low": 2500}
+ ],
+ "reunion": [
+  {"name": "Sclerophrys gutturalis", "group": "frog", "low": 600, "high": 3500, "pick": "IN1598222"}
+ ],
+ "highlands": [
+  {"name": "Bufo bufo", "group": "frog", "pick": "IN305638", "low": 600, "high": 2500}
+ ],
+ "donana": [
+  {"name": "Pelodytes ibericus", "group": "frog", "pick": "IN327802"},
+  {"name": "Pelophylax perezi", "group": "frog", "pick": "IN287945", "low": 600, "high": 5000},
+  {"name": "Hyla meridionalis", "group": "frog", "low": 800, "high": 5500, "pick": "IN1785325"},
+  {"name": "Cicada barbara", "group": "insect", "pick": "IN1202470", "low": 2300},
+  {"name": "Gryllotalpa vineae", "group": "insect", "pick": "IN292479", "low": 2300},
+  {"name": "Acheta hispanicus", "group": "insect", "low": 3000, "pick": "IN306035"},
+  {"name": "Cervus elaphus", "group": "mammal", "pick": "IN2174952", "low": 300, "high": 2500}
+ ],
+ "lapland": [
+
+ ],
+ "everglades": [
+  {"name": "Lithobates grylio", "group": "frog", "pick": "IN2072772", "low": 150, "high": 3000},
+  {"name": "Acris gryllus", "group": "frog", "pick": "IN2072773", "low": 2700, "high": 5500},
+  {"name": "Gastrophryne carolinensis", "group": "frog", "pick": "IN1993415", "low": 2300, "high": 5300},
+  {"name": "Neotibicen davisi", "group": "insect", "pick": "IN1699277"},
+  {"name": "Neocurtilla hexadactyla", "group": "insect", "pick": "IN1927531", "low": 1500, "high": 2700},
+  {"name": "Neocicada hieroglyphica", "group": "insect", "pick": "IN1034055", "low": 3000},
+  {"name": "Sciurus carolinensis", "group": "mammal", "diurnal": true, "pick": "IN1457611", "low": 900}
+ ],
+ "sonora": [
+  {"name": "Scaphiopus couchii", "group": "frog", "pick": "IN2072076", "low": 600, "high": 4500},
+  {"name": "Dryophytes arenicolor", "group": "frog", "pick": "IN2114645", "low": 500, "high": 4200},
+  {"name": "Lithobates catesbeianus", "group": "frog", "pick": "IN1482733", "low": 130, "high": 2500},
+  {"name": "Diceroprocta swalei", "group": "insect", "low": 5000, "pick": "IN2020824"},
+  {"name": "Cornuplura nigroalbata", "group": "insect", "pick": "IN1264500"},
+  {"name": "Canis latrans", "group": "mammal", "pick": "IN1755741", "low": 500, "high": 5000},
+  {"name": "Ammospermophilus harrisii", "group": "mammal", "diurnal": true, "pick": "IN608386", "low": 2300, "high": 4500, "gain": 10}
+ ],
+ "smokies": [
+  {"name": "Pseudacris crucifer", "group": "frog", "pick": "IN1838766", "low": 2200},
+  {"name": "Dryophytes chrysoscelis", "group": "frog", "pick": "IN2024433", "low": 800, "high": 3500},
+  {"name": "Anaxyrus americanus", "group": "frog", "pick": "IN1385504", "low": 1200, "high": 2300},
+  {"name": "Magicicada septendecim", "group": "insect", "low": 1000, "high": 2200, "pick": "IN1414040"},
+  {"name": "Pterophylla camellifolia", "group": "insect", "low": 2300, "pick": "IN2051342"},
+  {"name": "Neotibicen tibicen", "group": "insect", "pick": "IN2050531"},
+  {"name": "Tamias striatus", "group": "mammal", "diurnal": true, "pick": "IN1658783", "low": 2500}
+ ],
+ "costarica": [
+  {"name": "Oophaga pumilio", "group": "frog", "pick": "IN1828617", "low": 2500, "high": 6000},
+  {"name": "Leptodactylus savagei", "group": "frog", "high": 2500},
+  {"name": "Diasporus diastema", "group": "frog", "pick": "IN1731111", "low": 2300, "high": 4500},
+  {"name": "Zammara smaragdina", "group": "insect", "pick": "IN1298890"},
+  {"name": "Quesada gigas", "group": "insect", "pick": "IN1822707"},
+  {"name": "Neoconocephalus affinis", "group": "insect", "low": 7000},
+  {"name": "Alouatta palliata", "group": "mammal", "low": 250},
+  {"name": "Cebus imitator", "group": "mammal", "low": 900, "high": 6500}
+ ],
+ "pantanal": [
+  {"name": "Scinax acuminatus", "group": "frog"},
+  {"name": "Elachistocleis bicolor", "group": "frog", "low": 3300, "high": 5500},
+  {"name": "Pteronura brasiliensis", "group": "mammal"},
+  {"name": "Alouatta caraya", "group": "mammal", "low": 250, "high": 5000}
+ ],
+ "patagonia": [
+  {"name": "Batrachyla leptopus", "group": "frog", "pick": "IN1797643", "low": 1200, "high": 3500},
+  {"name": "Hylorina sylvatica", "group": "frog"},
+  {"name": "Pleurodema thaul", "group": "frog", "pick": "IN1589598", "low": 1300, "high": 2800},
+  {"name": "Conocephalus vitticollis", "group": "insect", "low": 8000, "gain": 10},
+  {"name": "Leopardus guigna", "group": "mammal", "low": 600}
+ ],
+ "mara": [
+  {"name": "Hyperolius viridiflavus", "group": "frog", "pick": "IN1293932", "low": 1500},
+  {"name": "Kassina senegalensis", "group": "frog"},
+  {"name": "Ptychadena anchietae", "group": "frog", "low": 2500, "high": 4500},
+  {"name": "Dendrohyrax arboreus", "group": "mammal"}
+ ],
+ "madagascar": [
+  {"name": "Mantella baroni", "group": "frog"},
+  {"name": "Boophis pyrrhus", "group": "frog", "low": 3300, "high": 6500},
+  {"name": "Yanga pulverea", "group": "insect"},
+  {"name": "Indri indri", "group": "mammal"},
+  {"name": "Eulemur fulvus", "group": "mammal", "pick": "IN1990779", "high": 3000}
+ ],
+ "ghats": [
+  {"name": "Pseudophilautus wynaadensis", "group": "frog", "low": 2000, "high": 7000},
+  {"name": "Hoplobatrachus tigerinus", "group": "frog", "high": 4500},
+  {"name": "Duttaphrynus melanostictus", "group": "frog", "low": 800, "high": 2600},
+  {"name": "Platylomia amicta", "group": "insect"},
+  {"name": "Dundubia emanatura", "group": "insect"},
+  {"name": "Funambulus tristriatus", "group": "mammal", "diurnal": true, "low": 1200},
+  {"name": "Ratufa indica", "group": "mammal", "diurnal": true, "low": 800, "high": 6500}
+ ],
+ "hokkaido": [
+  {"name": "Yezoterpnosia nigricosta", "group": "insect"},
+  {"name": "Oecanthus longicauda", "group": "insect", "low": 2100, "high": 3400, "gain": 10},
+  {"name": "Auritibicen bihamatus", "group": "insect"}
+ ],
+ "taiwan": [
+  {"name": "Zhangixalus moltrechti", "group": "frog"},
+  {"name": "Nidirana adenopleura", "group": "frog"},
+  {"name": "Microhyla fissipes", "group": "frog", "low": 600, "high": 3300},
+  {"name": "Cryptotympana takasagona", "group": "insect", "pick": "IN2015359"},
+  {"name": "Macrosemia kareisana", "group": "insect", "pick": "IN2156920"},
+  {"name": "Chremistica ochracea", "group": "insect"},
+  {"name": "Muntiacus reevesi", "group": "mammal"},
+  {"name": "Callosciurus erythraeus", "group": "mammal", "diurnal": true}
+ ],
+ "newzealand": [
+  {"name": "Ranoidea raniformis", "group": "frog", "high": 2600},
+  {"name": "Amphipsalta zelandica", "group": "insect"},
+  {"name": "Teleogryllus commodus", "group": "insect"},
+  {"name": "Kikihia muta", "group": "insect", "low": 4000},
+  {"name": "Trichosurus vulpecula", "group": "mammal"}
+ ],
+ "tasmania": [
+  {"name": "Crinia signifera", "group": "frog", "pick": "IN1806124", "low": 1700, "high": 5500},
+  {"name": "Limnodynastes dumerilii", "group": "frog", "pick": "IN2161422", "low": 250, "high": 1200},
+  {"name": "Litoria burrowsi", "group": "frog", "pick": "IN2050275", "low": 700, "high": 3500},
+  {"name": "Gelidea torrida", "group": "insect", "low": 3000},
+  {"name": "Psaltoda moerens", "group": "insect", "pick": "IN1276325"},
+  {"name": "Diemeniana euronotiana", "group": "insect"},
+  {"name": "Pseudocheirus peregrinus", "group": "mammal", "low": 1000}
  ]
 }

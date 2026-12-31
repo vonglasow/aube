@@ -6,7 +6,7 @@ import { TEXT } from "./text.js";
 const $ = id => document.getElementById(id);
 const [places, dots] = await Promise.all(["data/places.json", "data/globe.json"].map(u => fetch(u).then(r => r.json())));
 const muted = new Set();
-let lang = navigator.language?.startsWith("fr") ? "fr" : "en", place, playing = false, rows = [];
+let lang = navigator.language?.startsWith("fr") ? "fr" : "en", place, area, playing = false, rows = [];
 
 const mixer = new Mixer((i, state) => {
   const row = rows[i];
@@ -62,13 +62,14 @@ function render() {
   $("play").textContent = playing ? t.stop : t.play;
   $("globe").setAttribute("aria-label", t.globe);
   [$("place").textContent, $("region").textContent] = place[lang];
-  $("places").replaceChildren(...places.map(p => {
+  const choice = (text, on, act) => {
     const b = document.createElement("button");
-    b.type = "button"; b.textContent = p[lang][1].split(",")[0];
-    b.setAttribute("aria-pressed", p === place);
-    b.onclick = () => choose(p);
+    b.type = "button"; b.textContent = text; b.onclick = act;
+    b.setAttribute("aria-pressed", on);
     return b;
-  }));
+  };
+  $("areas").replaceChildren(...Object.entries(t.areas).map(([a, text]) => choice(text, a === area, () => { area = a; render(); $("areas").querySelector("[aria-pressed=true]").focus(); })));
+  $("places").replaceChildren(...places.filter(p => p.area === area).map(p => choice(p[lang][1].split(",")[0], p === place, () => choose(p))));
   rows = place.species.map((s, i) => {
     const li = document.createElement("li"), who = document.createElement("div"), b = document.createElement("b"), l = document.createElement("i");
     const bar = document.createElement("div"), off = document.createElement("button");
@@ -86,7 +87,7 @@ function render() {
     return li;
   });
   $("species").replaceChildren(...rows);
-  $("credits").replaceChildren(...places.flatMap(p => p.species).map(s => {
+  $("credits").replaceChildren(...[...new Map(places.flatMap(p => p.species).map(s => [s.ref, s])).values()].map(s => {
     const li = document.createElement("li"), a = document.createElement("a"), c = document.createElement("a");
     a.href = s.page; a.textContent = s.ref;
     c.href = s.licence; c.textContent = "CC " + s.licence.split("/").slice(4, 6).join(" ").toUpperCase();
@@ -103,7 +104,7 @@ function startVoices() {
 }
 
 function choose(p) {
-  place = p;
+  place = p; area = p.area;
   const m = bestMonth(p);
   $("month").value = m; $("hour").value = dawn(p, m);
   if (playing) startVoices();

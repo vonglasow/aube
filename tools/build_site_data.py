@@ -4,6 +4,9 @@ Usage: build_site_data.py [land-110m.geojson]   (the outline is only needed to r
 """
 import json, math, pathlib, sys
 
+sys.dont_write_bytecode = True
+from select_sounds import smooth
+
 R = pathlib.Path(__file__).resolve().parent.parent
 
 
@@ -43,20 +46,37 @@ def globe(path, n=11000):
     return dots
 
 
+def hour_curve(s):
+    """Fewer than five timed recordings say roughly when, not exactly: widen their peak."""
+    if s["timed"] >= 5:
+        return s["hour"]
+    wide = smooth(s["hour"], 2)
+    return [round(x / max(wide), 3) for x in wide]
+
+
 names = json.loads((R / "data/names.json").read_text())
 extra, choice = (json.loads(f.read_text()) if f.exists() else {} for f in (R / "data/extra.json", R / "data/extra_choice.json"))
+heard = {}  # one recording per species, whatever the place it comes from
+for s in (s for l in extra.values() for s in l):
+    for c in s["candidates"]:
+        if choice.get(s["name"], c["ref"]) == c["ref"]:
+            heard.setdefault(s["name"], c)
 out = []
 for p in json.loads((R / "data/selection.json").read_text()):
     species = []
     for s in p["species"]:
+        if not s["sound"] or not s["timed"]:
+            continue  # no usable recording, or no hour to place it
         c, (fr, en) = s["sound"], names["species"][s["name"]]
-        species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": s["hour"],
+        species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": hour_curve(s),
                         "seen": s["seen"], "timed": s["timed"], "group": "bird", "audio": f"audio/XC{c['xc']}.mp3", "ref": f"XC{c['xc']}",
                         "by": c["recordist"], "licence": c["licence"], "page": c["page"]})
     for s in extra.get(p["id"], []):
-        c = next(c for c in s["candidates"] if c["ref"] == choice.get(s["name"], s["candidates"][0]["ref"]))
+        if s["name"] not in heard or not s["timed"]:
+            continue
+        c = heard[s["name"]]
         fr, en = names["species"][s["name"]]
-        species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": s["hour"],
+        species.append({"latin": s["name"], "fr": fr, "en": en, "month": s["month"], "hour": hour_curve(s),
                         "seen": s["seen"], "timed": s["timed"], "group": s["group"], "audio": f"audio/{c['ref']}.mp3",
                         "ref": c["ref"], "by": c["recordist"], "licence": c["licence"], "page": c["page"]})
     out.append({"id": p["id"], **names["places"][p["id"]], "effort": p["effort"], "species": species})
@@ -67,4 +87,4 @@ if len(sys.argv) > 1:
     (R / "site/data/globe.json").write_text(json.dumps(d, separators=(",", ":")))
     print(len(d) // 2, "land points")
 (R / "data/downloads.tsv").write_text("".join(
-    f"XC{s['sound']['xc']}\t{s['sound']['url']}\n" for p in json.loads((R / "data/selection.json").read_text()) for s in p["species"]))
+    f"XC{s['sound']['xc']}\t{s['sound']['url']}\n" for p in json.loads((R / "data/selection.json").read_text()) for s in p["species"] if s["sound"] and s["timed"]))

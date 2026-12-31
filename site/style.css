@@ -11,6 +11,9 @@ main { display:grid; grid-template-columns:1fr 1fr; gap:clamp(1rem,4vw,3.5rem); 
 canvas { display:block; width:100%; aspect-ratio:1; max-height:62vh; touch-action:pan-y; cursor:grab; }
 nav { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; margin-top:.8rem; }
 button { font:inherit; color:inherit; background:var(--panel); border:1px solid rgba(242,239,230,.35); border-radius:99px; padding:.45rem 1rem; min-height:44px; cursor:pointer; }
+#areas { gap:.2rem .9rem; }
+#areas button { background:none; border:0; border-bottom:2px solid transparent; border-radius:0; padding:.2rem .1rem; }
+#areas button[aria-pressed=true] { color:var(--glow); border-color:var(--glow); }
 button:hover { border-color:var(--ink); }
 button[aria-pressed=true], button.main { background:var(--glow); color:#1b1420; border-color:var(--glow); }
 button.main { font-weight:600; min-width:8.5rem; }

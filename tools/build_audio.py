@@ -19,7 +19,9 @@ FILTER = ("silenceremove=start_periods=1:start_threshold=-55dB,atrim=0:40,"
 # hertz, to keep a deep roar or to leave out the insects around a frog. "gain",
 # in decibels, lifts a faint recording that the noise reduction would erase.
 LOW = {"bird": 110, "frog": 250, "insect": 1500, "mammal": 400}
-BAND = {s["name"]: s for l in json.loads((R / "data/extra_species.json").read_text()).values() for s in l}
+BAND = {}
+for s in (s for l in json.loads((R / "data/extra_species.json").read_text()).values() for s in l):
+    BAND.setdefault(s["name"], {}).update(s)  # a species of two places has one sound
 
 
 def band(species):
@@ -33,24 +35,34 @@ def band(species):
     return ",".join(parts)
 
 
+def loudness(path, sieve="anull"):
+    heard = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-t", "40", "-i", path, "-map", "0:a:0", "-af", f"{sieve},ebur128=framelog=quiet",
+                            "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float((re.findall(r"I:\s+(-?[\d.]+) LUFS", heard) or ["-70"])[-1])
+
+
 def build(job):
     sid, sieve = job
     src = next(iter(RAW.glob(sid + ".*")), None)
     if not src:
         return f"{sid}: sound missing"
-    r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-map", "0:a:0", "-map_metadata", "-1",
-                        "-af", FILTER.format(low=sieve), "-ac", "1", "-ar", "44100", "-b:a", "80k", OUT / (sid + ".mp3")],
-                       capture_output=True, text=True)
-    if r.returncode:
-        return f"{sid}: {r.stderr.strip()[:200]}"
-    heard = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", OUT / (sid + ".mp3"), "-af", "ebur128=framelog=quiet",
-                            "-f", "null", "-"], capture_output=True, text=True).stderr
-    loudness = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", heard)[-1])
-    return f"{sid}: too quiet, {loudness} LUFS" if loudness < -30 else None
+    out = OUT / (sid + ".mp3")
+    for lifted in (False, True):
+        r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", src, "-map", "0:a:0", "-map_metadata", "-1",
+                            "-af", FILTER.format(low=sieve), "-ac", "1", "-ar", "44100", "-b:a", "80k", out],
+                           capture_output=True, text=True)
+        if r.returncode:
+            return f"{sid}: {r.stderr.strip()[:200]}"
+        level = loudness(out)
+        if level >= (-35 if lifted else -30):  # a few short calls stay low on average
+            return None
+        if not lifted:  # too faint: the noise reduction took it for noise, so lift it first
+            sieve += f",volume={min(45, max(0, -24 - loudness(src, sieve))):.1f}dB"
+    return f"{sid}: too quiet, {level} LUFS"
 
 
 OUT.mkdir(parents=True, exist_ok=True)
-ids = [(s["ref"], band(s)) for p in json.loads((R / "site/data/places.json").read_text()) for s in p["species"]]
+ids = list({s["ref"]: (s["ref"], band(s)) for p in json.loads((R / "site/data/places.json").read_text()) for s in p["species"]}.values())
 with ThreadPoolExecutor(4) as ex:
     errors = [e for e in ex.map(build, ids) if e]
 print("\n".join(errors) or f"{len(ids)} sounds ready, {sum(f.stat().st_size for f in OUT.glob('*.mp3'))/1e6:.1f} MB")

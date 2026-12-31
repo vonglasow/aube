@@ -38,9 +38,14 @@ def score(m, group):
 if __name__ == "__main__":
     choice = {}
     picks = {s["name"]: s["pick"] for l in json.loads((R / "data/extra_species.json").read_text()).values() for s in l if "pick" in s}
-    for species in json.loads((R / "data/extra.json").read_text()).values():
+    known = {}
+    for s in (s for l in json.loads((R / "data/extra.json").read_text()).values() for s in l):
+        known.setdefault(s["name"], {**s, "candidates": []})["candidates"] += s["candidates"]
+    for species in [known.values()]:
         for s in species:
-            refs = [c["ref"] for c in s["candidates"]]
+            refs = list(dict.fromkeys(c["ref"] for c in s["candidates"]))
+            if not refs:
+                continue
             with ThreadPoolExecutor(3) as ex:
                 found = dict(zip(refs, ex.map(measure, refs)))
             choice[s["name"]] = picks.get(s["name"]) or max(refs, key=lambda r: score(found[r], s["group"]))

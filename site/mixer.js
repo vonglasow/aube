@@ -42,6 +42,9 @@ export class Mixer {
   setPlace(species) {
     this.clear();
     this.run++;
+    // A decoded sound weighs about 7 MB: forget those of the place left behind.
+    const kept = new Set(species.map(s => s.audio));
+    for (const url of this.buffers.keys()) if (!kept.has(url)) this.buffers.delete(url);
     this.voices = species.map((s, i) => {
       const { pan, distance } = position(i, species.length), { ctx } = this;
       const level = ctx.createGain(), far = ctx.createBiquadFilter(), side = ctx.createStereoPanner(), wet = ctx.createGain();

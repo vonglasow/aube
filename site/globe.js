@@ -31,7 +31,12 @@ export class Globe {
 
   hit(e) {
     const box = this.canvas.getBoundingClientRect(), x = e.clientX - box.left, y = e.clientY - box.top;
-    return this.places.find(p => { const [a, b, z] = this.project(p.lon, p.lat); return z > 0.05 && Math.hypot(a - x, b - y) < 24; });
+    let best = null, near = 24; // the nearest light, for some stand close together
+    for (const p of this.places) {
+      const [a, b, z] = this.project(p.lon, p.lat), d = Math.hypot(a - x, b - y);
+      if (z > 0.05 && d < near) { near = d; best = p; }
+    }
+    return best;
   }
 
   turnTo(place) {

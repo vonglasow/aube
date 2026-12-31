@@ -13,7 +13,8 @@ export function activity(species, month, hour) {
 
 export function utcOffset(place, month) {
   const [from, to] = place.summer ?? [13, 0];
-  return place.utc + (month + 1 >= from && month + 1 <= to ? 1 : 0);
+  const m = month + 1, on = from <= to || !place.summer ? m >= from && m <= to : m >= from || m <= to; // the southern summer crosses the new year
+  return place.utc + (on ? 1 : 0);
 }
 
 /** Height of the sun in degrees, in the middle of the month, at local clock time. */
@@ -46,9 +47,9 @@ export function nightfall(place, month) {
   return null;
 }
 
-/** The month when the most species are in season, whatever the hour. */
+/** The month when the most birds are in season: the page opens at dawn, their hour. */
 export function bestMonth(place) {
-  const sum = m => place.species.reduce((t, s) => t + s.month[m], 0);
+  const sum = m => place.species.reduce((t, s) => t + (s.group === "bird" ? s.month[m] : 0), 0);
   return [...Array(12).keys()].reduce((a, m) => (sum(m) > sum(a) ? m : a), 0);
 }
 

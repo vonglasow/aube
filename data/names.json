@@ -11,7 +11,8 @@
    ],
    "lat": -3.0,
    "lon": -60.0,
-   "utc": -4
+   "utc": -4,
+   "area": "samerica"
   },
   "iceland": {
    "fr": [
@@ -24,7 +25,8 @@
    ],
    "lat": 65.0,
    "lon": -18.5,
-   "utc": 0
+   "utc": 0,
+   "area": "europe"
   },
   "bialowieza": {
    "fr": [
@@ -41,7 +43,8 @@
    "summer": [
     4,
     10
-   ]
+   ],
+   "area": "europe"
   },
   "kruger": {
    "fr": [
@@ -54,7 +57,8 @@
    ],
    "lat": -24.0,
    "lon": 31.4,
-   "utc": 2
+   "utc": 2,
+   "area": "africa"
   },
   "daintree": {
    "fr": [
@@ -67,7 +71,8 @@
    ],
    "lat": -16.8,
    "lon": 145.5,
-   "utc": 10
+   "utc": 10,
+   "area": "oceania"
   },
   "borneo": {
    "fr": [
@@ -80,7 +85,400 @@
    ],
    "lat": 5.3,
    "lon": 117.3,
-   "utc": 8
+   "utc": 8,
+   "area": "asia"
+  },
+  "camargue": {
+   "fr": [
+    "Delta du Rhône",
+    "Camargue, France"
+   ],
+   "en": [
+    "Rhône delta",
+    "Camargue, France"
+   ],
+   "lat": 43.55,
+   "lon": 4.6,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "pyrenees": {
+   "fr": [
+    "Forêts et estives",
+    "Pyrénées, France"
+   ],
+   "en": [
+    "Forests and pastures",
+    "Pyrenees, France"
+   ],
+   "lat": 42.85,
+   "lon": 0.4,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "alps": {
+   "fr": [
+    "Haute montagne",
+    "Alpes, France"
+   ],
+   "en": [
+    "High mountains",
+    "Alps, France"
+   ],
+   "lat": 44.9,
+   "lon": 6.6,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "fontainebleau": {
+   "fr": [
+    "Forêt de Fontainebleau",
+    "Île-de-France, France"
+   ],
+   "en": [
+    "Fontainebleau forest",
+    "Île-de-France, France"
+   ],
+   "lat": 48.42,
+   "lon": 2.65,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "brittany": {
+   "fr": [
+    "Côtes et bocage",
+    "Bretagne, France"
+   ],
+   "en": [
+    "Coasts and hedgerows",
+    "Brittany, France"
+   ],
+   "lat": 48.4,
+   "lon": -4.0,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "corsica": {
+   "fr": [
+    "Maquis et montagne",
+    "Corse, France"
+   ],
+   "en": [
+    "Scrubland and mountains",
+    "Corsica, France"
+   ],
+   "lat": 42.15,
+   "lon": 9.1,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "france"
+  },
+  "guiana": {
+   "fr": [
+    "Forêt guyanaise",
+    "Guyane, France"
+   ],
+   "en": [
+    "Guianan forest",
+    "French Guiana, France"
+   ],
+   "lat": 4.6,
+   "lon": -52.7,
+   "utc": -3,
+   "area": "france"
+  },
+  "reunion": {
+   "fr": [
+    "Forêts d’altitude",
+    "La Réunion, France"
+   ],
+   "en": [
+    "Highland forests",
+    "Réunion, France"
+   ],
+   "lat": -21.1,
+   "lon": 55.5,
+   "utc": 4,
+   "area": "france"
+  },
+  "highlands": {
+   "fr": [
+    "Pinèdes et landes",
+    "Écosse, Royaume-Uni"
+   ],
+   "en": [
+    "Pinewoods and moors",
+    "Scotland, United Kingdom"
+   ],
+   "lat": 57.3,
+   "lon": -4.5,
+   "utc": 0,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "europe"
+  },
+  "donana": {
+   "fr": [
+    "Marais de Doñana",
+    "Andalousie, Espagne"
+   ],
+   "en": [
+    "Doñana marshes",
+    "Andalusia, Spain"
+   ],
+   "lat": 37.0,
+   "lon": -6.4,
+   "utc": 1,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "europe"
+  },
+  "lapland": {
+   "fr": [
+    "Taïga et tourbières",
+    "Laponie, Finlande"
+   ],
+   "en": [
+    "Taiga and bogs",
+    "Lapland, Finland"
+   ],
+   "lat": 68.8,
+   "lon": 26.5,
+   "utc": 2,
+   "summer": [
+    4,
+    10
+   ],
+   "area": "europe"
+  },
+  "everglades": {
+   "fr": [
+    "Marais des Everglades",
+    "Floride, États-Unis"
+   ],
+   "en": [
+    "Everglades marshes",
+    "Florida, United States"
+   ],
+   "lat": 25.8,
+   "lon": -81.0,
+   "utc": -5,
+   "summer": [
+    3,
+    10
+   ],
+   "area": "namerica"
+  },
+  "sonora": {
+   "fr": [
+    "Désert de Sonora",
+    "Arizona, États-Unis"
+   ],
+   "en": [
+    "Sonoran desert",
+    "Arizona, United States"
+   ],
+   "lat": 32.0,
+   "lon": -110.7,
+   "utc": -7,
+   "area": "namerica"
+  },
+  "smokies": {
+   "fr": [
+    "Great Smoky Mountains",
+    "Appalaches, États-Unis"
+   ],
+   "en": [
+    "Great Smoky Mountains",
+    "Appalachians, United States"
+   ],
+   "lat": 35.6,
+   "lon": -83.5,
+   "utc": -5,
+   "summer": [
+    3,
+    10
+   ],
+   "area": "namerica"
+  },
+  "costarica": {
+   "fr": [
+    "Forêt tropicale",
+    "Costa Rica"
+   ],
+   "en": [
+    "Tropical forest",
+    "Costa Rica"
+   ],
+   "lat": 10.4,
+   "lon": -84.1,
+   "utc": -6,
+   "area": "namerica"
+  },
+  "pantanal": {
+   "fr": [
+    "Plaine du Pantanal",
+    "Pantanal, Brésil"
+   ],
+   "en": [
+    "Pantanal floodplain",
+    "Pantanal, Brazil"
+   ],
+   "lat": -18.2,
+   "lon": -56.8,
+   "utc": -4,
+   "area": "samerica"
+  },
+  "patagonia": {
+   "fr": [
+    "Forêt valdivienne",
+    "Patagonie, Chili"
+   ],
+   "en": [
+    "Valdivian forest",
+    "Patagonia, Chile"
+   ],
+   "lat": -42.0,
+   "lon": -72.8,
+   "utc": -4,
+   "summer": [
+    9,
+    3
+   ],
+   "area": "samerica"
+  },
+  "mara": {
+   "fr": [
+    "Savanes et hautes terres",
+    "Kenya"
+   ],
+   "en": [
+    "Savannas and highlands",
+    "Kenya"
+   ],
+   "lat": -0.9,
+   "lon": 35.9,
+   "utc": 3,
+   "area": "africa"
+  },
+  "madagascar": {
+   "fr": [
+    "Forêt de l’Est",
+    "Madagascar"
+   ],
+   "en": [
+    "Eastern rainforest",
+    "Madagascar"
+   ],
+   "lat": -18.9,
+   "lon": 48.5,
+   "utc": 3,
+   "area": "africa"
+  },
+  "ghats": {
+   "fr": [
+    "Ghats occidentaux",
+    "Inde du Sud"
+   ],
+   "en": [
+    "Western Ghats",
+    "South India"
+   ],
+   "lat": 11.0,
+   "lon": 76.6,
+   "utc": 5.5,
+   "area": "asia"
+  },
+  "hokkaido": {
+   "fr": [
+    "Marais et forêts",
+    "Hokkaido, Japon"
+   ],
+   "en": [
+    "Marshes and forests",
+    "Hokkaido, Japan"
+   ],
+   "lat": 43.6,
+   "lon": 144.3,
+   "utc": 9,
+   "area": "asia"
+  },
+  "taiwan": {
+   "fr": [
+    "Forêts de montagne",
+    "Taïwan"
+   ],
+   "en": [
+    "Mountain forests",
+    "Taiwan"
+   ],
+   "lat": 24.3,
+   "lon": 121.3,
+   "utc": 8,
+   "area": "asia"
+  },
+  "newzealand": {
+   "fr": [
+    "Forêts et côtes",
+    "Nouvelle-Zélande"
+   ],
+   "en": [
+    "Forests and coasts",
+    "New Zealand"
+   ],
+   "lat": -41.8,
+   "lon": 172.8,
+   "utc": 12,
+   "summer": [
+    10,
+    3
+   ],
+   "area": "oceania"
+  },
+  "tasmania": {
+   "fr": [
+    "Forêt tempérée",
+    "Tasmanie, Australie"
+   ],
+   "en": [
+    "Temperate forest",
+    "Tasmania, Australia"
+   ],
+   "lat": -42.2,
+   "lon": 146.6,
+   "utc": 10,
+   "summer": [
+    10,
+    3
+   ],
+   "area": "oceania"
   }
  },
  "species": {
@@ -339,6 +737,1230 @@
   "Hylobates funereus": [
    "Gibbon du nord de Bornéo",
    "North Bornean Gibbon"
+  ],
+  "Acanthis flammea": [
+   "Sizerin flammé",
+   "Common Redpoll"
+  ],
+  "Acheta hispanicus": [
+   "Grillon Acheta hispanicus",
+   "Acheta hispanicus cricket"
+  ],
+  "Acris gryllus": [
+   "Rainette grillon du Sud",
+   "Southern Cricket Frog"
+  ],
+  "Acrocephalus scirpaceus": [
+   "Rousserolle effarvatte",
+   "Eurasian Reed Warbler"
+  ],
+  "Adenomera andreae": [
+   "Adénomère familière",
+   "Lowland Tropical Bullfrog"
+  ],
+  "Adenomera hylaedactyla": [
+   "Adénomère à doigts fins",
+   "Napo Tropical Bullfrog"
+  ],
+  "Aegolius acadicus": [
+   "Petite Nyctale",
+   "Northern Saw-whet Owl"
+  ],
+  "Aegolius funereus": [
+   "Nyctale de Tengmalm",
+   "Boreal Owl"
+  ],
+  "Aerodramus francicus": [
+   "Salangane des Mascareignes",
+   "Mascarene Swiftlet"
+  ],
+  "Alauda arvensis": [
+   "Alouette des champs",
+   "Eurasian Skylark"
+  ],
+  "Allobates femoralis": [
+   "Allobate fémoral",
+   "Brilliant-thighed poison arrow frog"
+  ],
+  "Alouatta caraya": [
+   "Hurleur noir",
+   "Black Howler Monkey"
+  ],
+  "Alouatta macconnelli": [
+   "Hurleur roux de Guyane",
+   "Guianan Red Howler Monkey"
+  ],
+  "Alouatta palliata": [
+   "Hurleur à manteau",
+   "Ecuadorian Mantled Howling Monkey"
+  ],
+  "Alouatta seniculus": [
+   "Hurleur roux",
+   "Colombian Red Howler"
+  ],
+  "Alytes obstetricans": [
+   "Alyte accoucheur",
+   "Common Midwife Toad"
+  ],
+  "Amazilia tzacatl": [
+   "Ariane à ventre gris",
+   "Rufous-tailed Hummingbird"
+  ],
+  "Ammospermophilus harrisii": [
+   "Écureuil-antilope de Harris",
+   "Harris's Antelope Squirrel"
+  ],
+  "Amphipsalta zelandica": [
+   "Cigale chorale",
+   "Chorus cicada"
+  ],
+  "Anas platyrhynchos": [
+   "Canard colvert",
+   "Mallard"
+  ],
+  "Anaxyrus americanus": [
+   "Crapaud d’Amérique",
+   "American Toad"
+  ],
+  "Anhinga anhinga": [
+   "Anhinga d’Amérique",
+   "Anhinga"
+  ],
+  "Anodorhynchus hyacinthinus": [
+   "Ara hyacinthe",
+   "Hyacinth Macaw"
+  ],
+  "Anthochaera paradoxa": [
+   "Méliphage à pendeloques",
+   "Yellow Wattlebird"
+  ],
+  "Anthus spinoletta": [
+   "Pipit spioncelle",
+   "Water pipit"
+  ],
+  "Antrostomus carolinensis": [
+   "Engoulevent de Caroline",
+   "Chuck-will's-widow"
+  ],
+  "Aphrastura spinicauda": [
+   "Synallaxe rayadito",
+   "Thorn-tailed Rayadito"
+  ],
+  "Arctocephalus forsteri": [
+   "Otarie de Nouvelle-Zélande",
+   "New Zealand Fur Seal"
+  ],
+  "Ardea alba": [
+   "Grande Aigrette",
+   "Great Egret"
+  ],
+  "Ardea cinerea": [
+   "Héron cendré",
+   "Grey Heron"
+  ],
+  "Ardea purpurea": [
+   "Héron pourpré",
+   "Purple Heron"
+  ],
+  "Asio madagascariensis": [
+   "Hibou malgache",
+   "Madagascan Owl"
+  ],
+  "Auritibicen bihamatus": [
+   "Cigale Auritibicen bihamatus",
+   "Auritibicen bihamatus cicada"
+  ],
+  "Baeolophus bicolor": [
+   "Mésange bicolore",
+   "Tufted Titmouse"
+  ],
+  "Barbitistes obtusus": [
+   "Barbitiste empourpré",
+   "Southern Saw-tailed Bush-cricket"
+  ],
+  "Batrachyla leptopus": [
+   "Grenouille des bois grise",
+   "Gray wood frog"
+  ],
+  "Bombina bombina": [
+   "Sonneur à ventre de feu",
+   "Fire-bellied Toad"
+  ],
+  "Boophis pyrrhus": [
+   "Grenouille Boophis pyrrhus",
+   "Red bright-eyed frog"
+  ],
+  "Bubo blakistoni": [
+   "Kétoupa de Blakiston",
+   "Blakiston's Eagle-owl"
+  ],
+  "Bucephala clangula": [
+   "Garrot à œil d'or",
+   "Common Goldeneye"
+  ],
+  "Bufo bufo": [
+   "Crapaud commun",
+   "Common toad"
+  ],
+  "Bufotes viridis": [
+   "Crapaud vert",
+   "European Green Toad"
+  ],
+  "Burhinus oedicnemus": [
+   "Œdicnème criard",
+   "Eurasian Stone-curlew"
+  ],
+  "Busarellus nigricollis": [
+   "Buse à tête blanche",
+   "Black-collared Hawk"
+  ],
+  "Callipepla gambelii": [
+   "Colin de Gambel",
+   "Gambel's Quail"
+  ],
+  "Callosciurus erythraeus": [
+   "Écureuil de Pallas",
+   "Pallas's Squirrel"
+  ],
+  "Campylorhynchus turdinus": [
+   "Troglodyte grivelé",
+   "Thrush-like Wren"
+  ],
+  "Canis latrans": [
+   "Coyote",
+   "Coyote"
+  ],
+  "Cantorchilus modestus": [
+   "Troglodyte modeste",
+   "Cabanis's Wren"
+  ],
+  "Capreolus capreolus": [
+   "Chevreuil",
+   "Roe Deer"
+  ],
+  "Caprimulgus affinis": [
+   "Engoulevent affin",
+   "Savanna Nightjar"
+  ],
+  "Cardinalis cardinalis": [
+   "Cardinal rouge",
+   "Northern Cardinal"
+  ],
+  "Carduelis corsicana": [
+   "Venturon corse",
+   "Corsican Finch"
+  ],
+  "Cebus imitator": [
+   "Capucin à face blanche du Panama",
+   "Panamanian White-faced Capuchin"
+  ],
+  "Cercomacra melanaria": [
+   "Grisin du Mato Grosso",
+   "Mato Grosso Antbird"
+  ],
+  "Cervus elaphus": [
+   "Cerf élaphe",
+   "Red deer"
+  ],
+  "Cettia cetti": [
+   "Bouscarle de Cetti",
+   "Cetti's Warbler"
+  ],
+  "Chlidonias hybrida": [
+   "Guifette moustac",
+   "Whiskered Tern"
+  ],
+  "Chloris chloris": [
+   "Verdier d’Europe",
+   "European Greenfinch"
+  ],
+  "Chremistica ochracea": [
+   "Cigale Chremistica ochracea",
+   "Chremistica ochracea cicada"
+  ],
+  "Cicada barbara": [
+   "Cigale Cicada barbara",
+   "Cicada barbara cicada"
+  ],
+  "Cicada orni": [
+   "Cigale grise",
+   "Grey Cicada"
+  ],
+  "Cicadetta fangoana": [
+   "Cigalette du Fango",
+   "Cicadetta fangoana cicada"
+  ],
+  "Cinnyris sovimanga": [
+   "Souimanga malgache",
+   "Souimanga Sunbird"
+  ],
+  "Cinnyris venustus": [
+   "Souimanga à ventre jaune",
+   "Variable Sunbird"
+  ],
+  "Circus maillardi": [
+   "Papangue",
+   "Réunion Harrier"
+  ],
+  "Cisticola chiniana": [
+   "Cisticole grinçante",
+   "Rattling Cisticola"
+  ],
+  "Colluricincla harmonica": [
+   "Siffleur gris",
+   "Grey Shrike-thrush"
+  ],
+  "Conocephalus vitticollis": [
+   "Conocéphale Conocephalus vitticollis",
+   "Conocephalus vitticollis katydid"
+  ],
+  "Cornuplura nigroalbata": [
+   "Cigale Cornuplura nigroalbata",
+   "Cornuplura nigroalbata cicada"
+  ],
+  "Corvus corax": [
+   "Grand corbeau",
+   "Northern Raven"
+  ],
+  "Corvus cornix": [
+   "Corneille mantelée",
+   "Hooded Crow"
+  ],
+  "Corvus corone": [
+   "Corneille noire",
+   "Carrion Crow"
+  ],
+  "Corvus macrorhynchos": [
+   "Corbeau à gros bec",
+   "Large-billed Crow"
+  ],
+  "Corvus tasmanicus": [
+   "Corbeau de Tasmanie",
+   "Forest Raven"
+  ],
+  "Cossypha semirufa": [
+   "Cossyphe de Rüppell",
+   "Rueppell's Robin-chat"
+  ],
+  "Crinia signifera": [
+   "Grenouille Crinia signifera",
+   "Brown Froglet"
+  ],
+  "Crithagra striolata": [
+   "Serin strié",
+   "Streaky Seedeater"
+  ],
+  "Cryptotympana takasagona": [
+   "Cigale Cryptotympana takasagona",
+   "Cryptotympana takasagona cicada"
+  ],
+  "Cuculus canorus": [
+   "Coucou gris",
+   "Common Cuckoo"
+  ],
+  "Curruca melanocephala": [
+   "Fauvette mélanocéphale",
+   "Sardinian Warbler"
+  ],
+  "Cyanistes caeruleus": [
+   "Mésange bleue",
+   "Eurasian Blue Tit"
+  ],
+  "Decticus verrucivorus": [
+   "Dectique verrucivore",
+   "Wart-biter"
+  ],
+  "Dendrocitta formosae": [
+   "Témia de Swinhoe",
+   "Grey Treepie"
+  ],
+  "Dendrocitta vagabunda": [
+   "Témia vagabonde",
+   "Rufous Treepie"
+  ],
+  "Dendrohyrax arboreus": [
+   "Daman des arbres du Sud",
+   "Eastern Tree Dassie"
+  ],
+  "Diasporus diastema": [
+   "Grenouille tink",
+   "Tink Frog"
+  ],
+  "Diceroprocta swalei": [
+   "Cigale Diceroprocta swalei",
+   "Diceroprocta swalei cicada"
+  ],
+  "Dicrurus forficatus": [
+   "Drongo malgache",
+   "Crested Drongo"
+  ],
+  "Dicrurus paradiseus": [
+   "Drongo à raquettes",
+   "Greater Racket-tailed Drongo"
+  ],
+  "Diemeniana euronotiana": [
+   "Cigale Diemeniana euronotiana",
+   "Golden Twanger"
+  ],
+  "Dorisiana metcalfi": [
+   "Cigale Dorisiana metcalfi",
+   "Dorisiana metcalfi cicada"
+  ],
+  "Dryocopus martius": [
+   "Pic noir",
+   "Black Woodpecker"
+  ],
+  "Dryophytes arenicolor": [
+   "Rainette des canyons",
+   "Canyon Treefrog"
+  ],
+  "Dryophytes chrysoscelis": [
+   "Rainette criarde",
+   "Cope's Gray Treefrog"
+  ],
+  "Dundubia emanatura": [
+   "Cigale Dundubia emanatura",
+   "Dundubia emanatura cicada"
+  ],
+  "Duttaphrynus melanostictus": [
+   "Crapaud masqué",
+   "Asian toad"
+  ],
+  "Egretta garzetta": [
+   "Aigrette garzette",
+   "Little Egret"
+  ],
+  "Elachistocleis bicolor": [
+   "Grenouille ovale bicolore",
+   "Two-colored oval frog"
+  ],
+  "Emberiza cia": [
+   "Bruant fou",
+   "Rock Bunting"
+  ],
+  "Emberiza cirlus": [
+   "Bruant zizi",
+   "Cirl bunting"
+  ],
+  "Emberiza schoeniclus": [
+   "Bruant des roseaux",
+   "Common Reed Bunting"
+  ],
+  "Eneoptera surinamensis": [
+   "Grillon du Surinam",
+   "Eneoptera surinamensis cricket"
+  ],
+  "Ephippiger diurnus": [
+   "Éphippigère des vignes",
+   "Common Saddle Bush-cricket"
+  ],
+  "Erithacus rubecula": [
+   "Rougegorge familier",
+   "European Robin"
+  ],
+  "Eudynamys scolopaceus": [
+   "Coucou koël",
+   "Asian Koel"
+  ],
+  "Eulemur fulvus": [
+   "Lémur brun",
+   "Brown lemur"
+  ],
+  "Eumodicogryllus bordigalensis": [
+   "Grillon bordelais",
+   "Bordeaux Cricket"
+  ],
+  "Ficedula hypoleuca": [
+   "Gobemouche noir",
+   "European Pied Flycatcher"
+  ],
+  "Foudia madagascariensis": [
+   "Foudi rouge",
+   "Madagascar Red Fody"
+  ],
+  "Fulica atra": [
+   "Foulque macroule",
+   "Eurasian Coot"
+  ],
+  "Funambulus tristriatus": [
+   "Écureuil palmiste des jungles",
+   "Jungle Palm Squirrel"
+  ],
+  "Furnarius rufus": [
+   "Fournier roux",
+   "Rufous Hornero"
+  ],
+  "Gallinago hardwickii": [
+   "Bécassine du Japon",
+   "Japanese Snipe"
+  ],
+  "Gallinula chloropus": [
+   "Gallinule poule-d’eau",
+   "Common Moorhen"
+  ],
+  "Gallirallus australis": [
+   "Râle wéka",
+   "Weka"
+  ],
+  "Gastrophryne carolinensis": [
+   "Crapaud à bouche étroite de Caroline",
+   "Eastern narrowmouth toad"
+  ],
+  "Gelidea torrida": [
+   "Cigale Gelidea torrida",
+   "Gelidea torrida cicada"
+  ],
+  "Gerygone igata": [
+   "Gérygone de Nouvelle-Zélande",
+   "Grey Gerygone"
+  ],
+  "Glaucidium nana": [
+   "Chevêchette australe",
+   "Austral Pygmy Owl"
+  ],
+  "Glyphorynchus spirurus": [
+   "Grimpar bec-en-coin",
+   "Wedge-billed Woodcreeper"
+  ],
+  "Grus japonensis": [
+   "Grue du Japon",
+   "Red-crowned Crane"
+  ],
+  "Gryllotalpa vineae": [
+   "Courtilière des vignes",
+   "Gryllotalpa vineae mole cricket"
+  ],
+  "Gryllus bimaculatus": [
+   "Grillon provençal",
+   "Two-spotted cricket"
+  ],
+  "Gryllus campestris": [
+   "Grillon des champs",
+   "Field cricket"
+  ],
+  "Haematopus ostralegus": [
+   "Huîtrier pie",
+   "Eurasian Oystercatcher"
+  ],
+  "Haematopus unicolor": [
+   "Huîtrier variable",
+   "Variable Oystercatcher"
+  ],
+  "Haemorhous mexicanus": [
+   "Roselin familier",
+   "House finch"
+  ],
+  "Halichoerus grypus": [
+   "Phoque gris",
+   "Grey Seal"
+  ],
+  "Himantopus himantopus": [
+   "Échasse blanche",
+   "Black-winged stilt"
+  ],
+  "Hirundo rustica": [
+   "Hirondelle rustique",
+   "Barn Swallow"
+  ],
+  "Hoplobatrachus tigerinus": [
+   "Grenouille taureau indienne",
+   "Indian Bullfrog"
+  ],
+  "Horornis diphone": [
+   "Bouscarle chanteuse",
+   "Japanese Bush Warbler"
+  ],
+  "Hyla arborea": [
+   "Rainette verte",
+   "Common tree frog"
+  ],
+  "Hyla meridionalis": [
+   "Rainette méridionale",
+   "Mediterranean tree frog"
+  ],
+  "Hyla sarda": [
+   "Rainette sarde",
+   "Sardinian Tree Frog"
+  ],
+  "Hylorina sylvatica": [
+   "Grenouille émeraude des forêts",
+   "Emerald Forest Frog"
+  ],
+  "Hyperolius viridiflavus": [
+   "Hyperolie commune",
+   "Common Reed Frog"
+  ],
+  "Hypsipetes borbonicus": [
+   "Bulbul de Bourbon",
+   "Olivaceous Bulbul"
+  ],
+  "Hypsipetes madagascariensis": [
+   "Bulbul malgache",
+   "Madagascar Black Bulbul"
+  ],
+  "Indri indri": [
+   "Indri",
+   "Indri"
+  ],
+  "Inia geoffrensis": [
+   "Dauphin rose de l’Amazone",
+   "Amazon River Dolphin"
+  ],
+  "Junco hyemalis": [
+   "Junco ardoisé",
+   "Dark-eyed Junco"
+  ],
+  "Kikihia muta": [
+   "Cigale variable",
+   "Variable cicada"
+  ],
+  "Laniarius major": [
+   "Grand Gonolek",
+   "Tropical Boubou"
+  ],
+  "Larus argentatus": [
+   "Goéland argenté",
+   "European Herring Gull"
+  ],
+  "Larus schistisagus": [
+   "Goéland à manteau ardoisé",
+   "Slaty-backed Gull"
+  ],
+  "Leopardus guigna": [
+   "Guigna",
+   "Guigna"
+  ],
+  "Leptocoma zeylonica": [
+   "Souimanga à croupion pourpre",
+   "Purple-rumped Sunbird"
+  ],
+  "Leptodactylus podicipinus": [
+   "Leptodactyle Podicipinus",
+   "Leptodactylus podicipinus frog"
+  ],
+  "Leptodactylus savagei": [
+   "Leptodactyle de Savage",
+   "Savage's Thin-toed Frog"
+  ],
+  "Leptophyes punctatissima": [
+   "Sauterelle ponctuée",
+   "Speckled bush-cricket"
+  ],
+  "Limnodynastes dumerilii": [
+   "Grenouille-banjo",
+   "Banjo Frog"
+  ],
+  "Linaria cannabina": [
+   "Linotte mélodieuse",
+   "Common Linnet"
+  ],
+  "Lithobates catesbeianus": [
+   "Grenouille taureau",
+   "Bullfrog"
+  ],
+  "Lithobates grylio": [
+   "Grenouille-cochon",
+   "Pig Frog"
+  ],
+  "Litoria burrowsi": [
+   "Rainette de Burrows",
+   "Burrows Tree Frog"
+  ],
+  "Lontra canadensis": [
+   "Loutre de rivière",
+   "North American River Otter"
+  ],
+  "Lontra provocax": [
+   "Loutre du Chili",
+   "Southern River Otter"
+  ],
+  "Loxia curvirostra": [
+   "Beccroisé des sapins",
+   "Common crossbill"
+  ],
+  "Macrosemia kareisana": [
+   "Cigale Macrosemia kareisana",
+   "Macrosemia kareisana cicada"
+  ],
+  "Magicicada septendecim": [
+   "Cigale de dix-sept ans",
+   "Seventeen-year Cicada"
+  ],
+  "Malurus cyaneus": [
+   "Mérion superbe",
+   "Superb Fairy-wren"
+  ],
+  "Mantella baroni": [
+   "Mantelle de Baron",
+   "Baron's Mantella"
+  ],
+  "Marmota marmota": [
+   "Marmotte des Alpes",
+   "Alpine Marmot"
+  ],
+  "Martes martes": [
+   "Martre des pins",
+   "European Pine Marten"
+  ],
+  "Melanerpes carolinus": [
+   "Pic à ventre roux",
+   "Red-bellied Woodpecker"
+  ],
+  "Melanerpes uropygialis": [
+   "Pic des saguaros",
+   "Gila Woodpecker"
+  ],
+  "Microhyla fissipes": [
+   "Microhyle fissipes",
+   "Microhyla fissipes frog"
+  ],
+  "Mniotilta varia": [
+   "Paruline noir et blanc",
+   "Black-and-white Warbler"
+  ],
+  "Motacilla flava": [
+   "Bergeronnette printanière",
+   "Western Yellow Wagtail"
+  ],
+  "Muntiacus reevesi": [
+   "Muntjac de Reeves",
+   "Chinese Muntjac"
+  ],
+  "Mustela erminea": [
+   "Hermine",
+   "Stoat"
+  ],
+  "Myocastor coypus": [
+   "Ragondin",
+   "Nutria"
+  ],
+  "Natula averni": [
+   "Grillon Natula averni",
+   "Natula averni cricket"
+  ],
+  "Nemobius sylvestris": [
+   "Grillon des bois",
+   "Wood-cricket"
+  ],
+  "Neocicada hieroglyphica": [
+   "Cigale hiéroglyphe",
+   "Hieroglyphic Cicada"
+  ],
+  "Neoconocephalus affinis": [
+   "Sauterelle Neoconocephalus affinis",
+   "Neoconocephalus affinis katydid"
+  ],
+  "Neocurtilla hexadactyla": [
+   "Courtilière à six doigts",
+   "Northern Mole Cricket"
+  ],
+  "Neotibicen davisi": [
+   "Cigale Neotibicen davisi",
+   "Neotibicen davisi cicada"
+  ],
+  "Neotibicen tibicen": [
+   "Cigale des marais",
+   "Swamp cicada"
+  ],
+  "Nesillas typica": [
+   "Nésille malgache",
+   "Madagascar Brush-warbler"
+  ],
+  "Newtonia brunneicauda": [
+   "Newtonie commune",
+   "Common Newtonia"
+  ],
+  "Nidirana adenopleura": [
+   "Grenouille Nidirana adenopleura",
+   "Nidirana adenopleura frog"
+  ],
+  "Ninox novaeseelandiae": [
+   "Ninoxe boubouk",
+   "Southern Boobook"
+  ],
+  "Ninox scutulata": [
+   "Ninoxe hirsute",
+   "Brown Boobook"
+  ],
+  "Nucifraga caryocatactes": [
+   "Cassenoix moucheté",
+   "Northern Nutcracker"
+  ],
+  "Numenius arquata": [
+   "Courlis cendré",
+   "Eurasian Curlew"
+  ],
+  "Numenius hudsonicus": [
+   "Courlis hudsonien",
+   "Hudsonian Whimbrel"
+  ],
+  "Oecanthus dulcisonans": [
+   "Grillon Oecanthus dulcisonans",
+   "Oecanthus dulcisonans cricket"
+  ],
+  "Oecanthus longicauda": [
+   "Grillon Oecanthus longicauda",
+   "Oecanthus longicauda cricket"
+  ],
+  "Oecanthus pellucens": [
+   "Grillon d’Italie",
+   "Italian Tree-cricket"
+  ],
+  "Oophaga pumilio": [
+   "Dendrobate fraise",
+   "Strawberry Poison Frog"
+  ],
+  "Orchelimum unispina": [
+   "Sauterelle Orchelimum unispina",
+   "Orchelimum unispina katydid"
+  ],
+  "Ortalis canicollis": [
+   "Ortalide du Chaco",
+   "Chaco Chachalaca"
+  ],
+  "Otus lettia": [
+   "Petit-duc à collier",
+   "Collared Scops Owl"
+  ],
+  "Otus scops": [
+   "Petit-duc scops",
+   "Eurasian Scops Owl"
+  ],
+  "Pandion haliaetus": [
+   "Balbuzard pêcheur",
+   "Osprey"
+  ],
+  "Papio anubis": [
+   "Babouin anubis",
+   "Anubis Baboon"
+  ],
+  "Parus major": [
+   "Mésange charbonnière",
+   "Great tit"
+  ],
+  "Passer domesticus": [
+   "Moineau domestique",
+   "House Sparrow"
+  ],
+  "Pelodytes ibericus": [
+   "Pélodyte ibérique",
+   "Iberian Parsley Frog"
+  ],
+  "Pelodytes punctatus": [
+   "Pélodyte ponctué",
+   "Parsley frog"
+  ],
+  "Pelophylax lessonae": [
+   "Petite grenouille verte",
+   "Pool frog"
+  ],
+  "Pelophylax perezi": [
+   "Grenouille de Pérez",
+   "Perez's Frog"
+  ],
+  "Pelophylax ridibundus": [
+   "Grenouille rieuse",
+   "Eurasian Marsh Frog"
+  ],
+  "Periparus ater": [
+   "Mésange noire",
+   "Coal Tit"
+  ],
+  "Phoenicopterus roseus": [
+   "Flamant rose",
+   "Greater Flamingo"
+  ],
+  "Phoenicurus ochruros": [
+   "Rougequeue noir",
+   "Black Redstart"
+  ],
+  "Phoenicurus phoenicurus": [
+   "Rougequeue à front blanc",
+   "Common Redstart"
+  ],
+  "Pholidoptera griseoaptera": [
+   "Decticelle cendrée",
+   "Dark bush-cricket"
+  ],
+  "Phylloscopus bonelli": [
+   "Pouillot de Bonelli",
+   "Bonelli's Warbler"
+  ],
+  "Phylloscopus collybita": [
+   "Pouillot véloce",
+   "Common Chiffchaff"
+  ],
+  "Phylloscopus trochilus": [
+   "Pouillot fitis",
+   "Willow warbler"
+  ],
+  "Pitangus sulphuratus": [
+   "Tyran quiquivi",
+   "Great Kiskadee"
+  ],
+  "Platycercus caledonicus": [
+   "Perruche à ventre jaune",
+   "Green Rosella"
+  ],
+  "Platycleis albopunctata": [
+   "Decticelle chagrinée",
+   "Grey bush-cricket"
+  ],
+  "Platycleis sabulosa": [
+   "Decticelle des sables",
+   "Platycleis sabulosa bush-cricket"
+  ],
+  "Platylomia amicta": [
+   "Cigale Platylomia amicta",
+   "Platylomia amicta cicada"
+  ],
+  "Platypleura basiviridis": [
+   "Cigale Platypleura basiviridis",
+   "Platypleura basiviridis cicada"
+  ],
+  "Plegadis falcinellus": [
+   "Ibis falcinelle",
+   "Glossy Ibis"
+  ],
+  "Pleurodema thaul": [
+   "Grenouille à quatre yeux du Chili",
+   "Chile Four-eyed Frog"
+  ],
+  "Poecile cinctus": [
+   "Mésange lapone",
+   "Siberian Tit"
+  ],
+  "Poecile montanus": [
+   "Mésange boréale",
+   "Willow Tit"
+  ],
+  "Pomatorhinus musicus": [
+   "Pomatorhin de Taïwan",
+   "Taiwan Scimitar Babbler"
+  ],
+  "Prosthemadera novaeseelandiae": [
+   "Méliphage tui",
+   "Tui"
+  ],
+  "Prunella modularis": [
+   "Accenteur mouchet",
+   "Dunnock"
+  ],
+  "Psaltoda moerens": [
+   "Cigale Psaltoda moerens",
+   "Psaltoda moerens cicada"
+  ],
+  "Psarocolius decumanus": [
+   "Cassique huppé",
+   "Crested Oropendola"
+  ],
+  "Psarocolius montezuma": [
+   "Cassique de Montezuma",
+   "Montezuma Oropendola"
+  ],
+  "Pseudacris crucifer": [
+   "Rainette crucifère",
+   "Spring Peeper"
+  ],
+  "Pseudocheirus peregrinus": [
+   "Possum à queue en anneau",
+   "Common Ring-tailed Possum"
+  ],
+  "Pseudophilautus wynaadensis": [
+   "Grenouille arboricole du Wayanad",
+   "Wayanad Bush Frog"
+  ],
+  "Psilopogon nuchalis": [
+   "Barbu de Formose",
+   "Taiwan Barbet"
+  ],
+  "Psilopogon viridis": [
+   "Barbu vert",
+   "White-cheeked Barbet"
+  ],
+  "Psilorhinus morio": [
+   "Geai enfumé",
+   "Brown Jay"
+  ],
+  "Pteronemobius heydenii": [
+   "Grillon des marais",
+   "Marsh-cricket"
+  ],
+  "Pteronura brasiliensis": [
+   "Loutre géante",
+   "Giant otter"
+  ],
+  "Pterophylla camellifolia": [
+   "Sauterelle katydide",
+   "Common True Katydid"
+  ],
+  "Ptychadena anchietae": [
+   "Grenouille d’Anchieta",
+   "Anchieta's Ridged Frog"
+  ],
+  "Puffinus puffinus": [
+   "Puffin des Anglais",
+   "Manx Shearwater"
+  ],
+  "Pycnonotus jocosus": [
+   "Bulbul Orphée",
+   "Red-whiskered Bulbul"
+  ],
+  "Pycnonotus sinensis": [
+   "Bulbul de Chine",
+   "Light-vented Bulbul"
+  ],
+  "Quesada gigas": [
+   "Cigale géante",
+   "Giant Cicada"
+  ],
+  "Quiscalus major": [
+   "Quiscale des marais",
+   "Boat-tailed Grackle"
+  ],
+  "Ramphastos ambiguus": [
+   "Toucan tocard",
+   "Yellow-throated Toucan"
+  ],
+  "Ramphocelus passerinii": [
+   "Tangara à croupion rouge",
+   "Passerini's Tanager"
+  ],
+  "Rana arvalis": [
+   "Grenouille des champs",
+   "Moor frog"
+  ],
+  "Rana temporaria": [
+   "Grenouille rousse",
+   "Common frog"
+  ],
+  "Ranoidea raniformis": [
+   "Rainette grondeuse",
+   "Growling Grass Frog"
+  ],
+  "Ratufa indica": [
+   "Écureuil géant de l’Inde",
+   "Indian Giant Squirrel"
+  ],
+  "Rhinella marina": [
+   "Crapaud buffle",
+   "Cane Toad"
+  ],
+  "Rhipidura albiscapa": [
+   "Rhipidure gris",
+   "Grey Fantail"
+  ],
+  "Rhipidura fuliginosa": [
+   "Rhipidure à collier",
+   "Grey Fantail"
+  ],
+  "Ruspolia nitidula": [
+   "Conocéphale gracieux",
+   "Large Conehead"
+  ],
+  "Saimiri sciureus": [
+   "Saïmiri commun",
+   "Common Squirrel Monkey"
+  ],
+  "Sarcophilus harrisii": [
+   "Diable de Tasmanie",
+   "Tasmanian Devil"
+  ],
+  "Saxicola tectes": [
+   "Traquet de la Réunion",
+   "Reunion Stonechat"
+  ],
+  "Scaphiopus couchii": [
+   "Crapaud de Couch",
+   "Couch's Spadefoot"
+  ],
+  "Scelorchilus rubecula": [
+   "Tourco rougegorge",
+   "Chucao Tapaculo"
+  ],
+  "Scinax acuminatus": [
+   "Rainette du Mato Grosso",
+   "Mato Grosso Snouted Treefrog"
+  ],
+  "Scinax boesemani": [
+   "Rainette de Boeseman",
+   "Boeseman's Snouted Treefrog"
+  ],
+  "Sciurus carolinensis": [
+   "Écureuil gris",
+   "Grey Squirrel"
+  ],
+  "Sciurus vulgaris": [
+   "Écureuil roux",
+   "Red squirrel"
+  ],
+  "Sclerophrys gutturalis": [
+   "Crapaud guttural",
+   "Guttural toad"
+  ],
+  "Sephanoides sephaniodes": [
+   "Colibri du Chili",
+   "Green-backed Firecrown"
+  ],
+  "Setophaga pinus": [
+   "Paruline des pins",
+   "Pine Warbler"
+  ],
+  "Sitta whiteheadi": [
+   "Sittelle corse",
+   "Corsican Nuthatch"
+  ],
+  "Strepera fuliginosa": [
+   "Réveilleur noir",
+   "Black Currawong"
+  ],
+  "Stumpffia obscoena": [
+   "Grenouille Stumpffia obscoena",
+   "Stumpffia obscoena frog"
+  ],
+  "Sturnus vulgaris": [
+   "Étourneau sansonnet",
+   "Common Starling"
+  ],
+  "Svercus palmetorum": [
+   "Grillon Svercus palmetorum",
+   "Svercus palmetorum cricket"
+  ],
+  "Sylvia atricapilla": [
+   "Fauvette à tête noire",
+   "Eurasian Blackcap"
+  ],
+  "Tamias striatus": [
+   "Tamia rayé",
+   "Eastern American Chipmunk"
+  ],
+  "Tamiasciurus hudsonicus": [
+   "Écureuil roux américain",
+   "American red squirrel"
+  ],
+  "Teleogryllus commodus": [
+   "Grillon noir des champs",
+   "Black field cricket"
+  ],
+  "Terpsiphone bourbonnensis": [
+   "Tchitrec des Mascareignes",
+   "Mascarene Paradise Flycatcher"
+  ],
+  "Terpsiphone mutata": [
+   "Tchitrec malgache",
+   "Malagasy Paradise Flycatcher"
+  ],
+  "Tetrao urogallus": [
+   "Grand Tétras",
+   "Western Capercaillie"
+  ],
+  "Tettigettalna argentata": [
+   "Cigale argentée",
+   "Silver Cicada"
+  ],
+  "Tettigonia viridissima": [
+   "Grande sauterelle verte",
+   "Great green bush-cricket"
+  ],
+  "Theristicus caerulescens": [
+   "Ibis plombé",
+   "Plumbeous Ibis"
+  ],
+  "Thraupis palmarum": [
+   "Tangara des palmiers",
+   "Palm Tanager"
+  ],
+  "Toxostoma curvirostre": [
+   "Moqueur à bec courbe",
+   "Curve-billed Thrasher"
+  ],
+  "Trachycephalus resinifictrix": [
+   "Rainette kunawalu",
+   "Amazon Milk Frog"
+  ],
+  "Trichosurus vulpecula": [
+   "Phalanger-renard",
+   "Common Brushtail Possum"
+  ],
+  "Tringa glareola": [
+   "Chevalier sylvain",
+   "Wood Sandpiper"
+  ],
+  "Troglodytes troglodytes": [
+   "Troglodyte mignon",
+   "Eurasian Wren"
+  ],
+  "Turdus abyssinicus": [
+   "Merle abyssinien",
+   "Abyssinian Thrush"
+  ],
+  "Turdus falcklandii": [
+   "Merle austral",
+   "Austral Thrush"
+  ],
+  "Turdus grayi": [
+   "Merle fauve",
+   "Clay-colored Thrush"
+  ],
+  "Turdus leucomelas": [
+   "Merle leucomèle",
+   "Pale-breasted Thrush"
+  ],
+  "Turdus merula": [
+   "Merle noir",
+   "Common Blackbird"
+  ],
+  "Turdus migratorius": [
+   "Merle d’Amérique",
+   "American Robin"
+  ],
+  "Vanellus chilensis": [
+   "Vanneau téro",
+   "Southern Lapwing"
+  ],
+  "Vireo solitarius": [
+   "Viréo à tête bleue",
+   "Blue-headed Vireo"
+  ],
+  "Vulpes lagopus": [
+   "Renard polaire",
+   "Arctic Fox"
+  ],
+  "Vulpes vulpes": [
+   "Renard roux",
+   "Red fox"
+  ],
+  "Yanga pulverea": [
+   "Cigale Yanga pulverea",
+   "Yanga pulverea cicada"
+  ],
+  "Yezoterpnosia nigricosta": [
+   "Cigale Yezoterpnosia nigricosta",
+   "Yezoterpnosia nigricosta cicada"
+  ],
+  "Zammara smaragdina": [
+   "Cigale émeraude",
+   "Emerald Cicada"
+  ],
+  "Zenaida asiatica": [
+   "Tourterelle à ailes blanches",
+   "White-winged Dove"
+  ],
+  "Zhangixalus moltrechti": [
+   "Rainette de Moltrecht",
+   "Moltrecht's Treefrog"
+  ],
+  "Zosterops borbonicus": [
+   "Zostérops des Mascareignes",
+   "Grey White-eye"
+  ],
+  "Zosterops lateralis": [
+   "Zostérops à dos gris",
+   "Silvereye"
+  ],
+  "Zosterops simplex": [
+   "Zostérops de Swinhoe",
+   "Swinhoe's White-eye"
   ]
  }
 }

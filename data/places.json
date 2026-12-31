@@ -1,116 +1,32 @@
 [
- {
-  "id": "amazonia",
-  "country": "BR",
-  "box": [
-   -4.5,
-   -1.5,
-   -61.5,
-   -58.5
-  ],
-  "species": [
-   "Lipaugus vociferans",
-   "Ramphastos tucanus",
-   "Cyphorhinus arada",
-   "Ortalis motmot",
-   "Percnostola rufifrons",
-   "Micrastur gilvicollis",
-   "Myrmothera campanisona"
-  ]
- },
- {
-  "id": "iceland",
-  "country": "IS",
-  "box": [
-   63.3,
-   66.6,
-   -24.5,
-   -13.5
-  ],
-  "species": [
-   "Turdus iliacus",
-   "Gavia stellata",
-   "Gallinago gallinago",
-   "Pluvialis apricaria",
-   "Cygnus cygnus",
-   "Numenius phaeopus",
-   "Anthus pratensis"
-  ]
- },
- {
-  "id": "bialowieza",
-  "country": "PL",
-  "box": [
-   52.2,
-   53.4,
-   22.8,
-   24.6
-  ],
-  "species": [
-   "Luscinia luscinia",
-   "Oriolus oriolus",
-   "Phylloscopus sibillatrix",
-   "Strix aluco",
-   "Crex crex",
-   "Fringilla coelebs",
-   "Ficedula parva"
-  ]
- },
- {
-  "id": "kruger",
-  "country": "ZA",
-  "box": [
-   -25.6,
-   -22.3,
-   30.5,
-   32.0
-  ],
-  "species": [
-   "Bostrychia hagedash",
-   "Cossypha heuglini",
-   "Streptopelia capicola",
-   "Halcyon senegalensis",
-   "Corythaixoides concolor",
-   "Trachyphonus vaillantii",
-   "Burhinus vermiculatus"
-  ]
- },
- {
-  "id": "daintree",
-  "country": "AU",
-  "box": [
-   -17.8,
-   -15.6,
-   144.8,
-   146.2
-  ],
-  "species": [
-   "Ptilinopus magnificus",
-   "Orthonyx spaldingii",
-   "Megapodius reinwardt",
-   "Oriolus flavocinctus",
-   "Psophodes olivaceus",
-   "Burhinus grallarius",
-   "Pitta versicolor"
-  ]
- },
- {
-  "id": "borneo",
-  "country": "MY",
-  "box": [
-   4.3,
-   6.3,
-   116.0,
-   118.6
-  ],
-  "species": [
-   "Buceros rhinoceros",
-   "Copsychus stricklandii",
-   "Psilopogon duvaucelii",
-   "Eurylaimus ochromalus",
-   "Carpococcyx radiceus",
-   "Rollulus rouloul",
-   "Erythropitta ussheri"
-  ]
- }
+ {"id": "amazonia", "country": "BR", "box": [-4.5, -1.5, -61.5, -58.5], "species": ["Lipaugus vociferans", "Ramphastos tucanus", "Cyphorhinus arada", "Ortalis motmot", "Percnostola rufifrons", "Micrastur gilvicollis", "Myrmothera campanisona"]},
+ {"id": "iceland", "country": "IS", "box": [63.3, 66.6, -24.5, -13.5], "species": ["Turdus iliacus", "Gavia stellata", "Gallinago gallinago", "Pluvialis apricaria", "Cygnus cygnus", "Numenius phaeopus", "Anthus pratensis"]},
+ {"id": "bialowieza", "country": "PL", "box": [52.2, 53.4, 22.8, 24.6], "species": ["Luscinia luscinia", "Oriolus oriolus", "Phylloscopus sibillatrix", "Strix aluco", "Crex crex", "Fringilla coelebs", "Ficedula parva"]},
+ {"id": "kruger", "country": "ZA", "box": [-25.6, -22.3, 30.5, 32.0], "species": ["Bostrychia hagedash", "Cossypha heuglini", "Streptopelia capicola", "Halcyon senegalensis", "Corythaixoides concolor", "Trachyphonus vaillantii", "Burhinus vermiculatus"]},
+ {"id": "daintree", "country": "AU", "box": [-17.8, -15.6, 144.8, 146.2], "species": ["Ptilinopus magnificus", "Orthonyx spaldingii", "Megapodius reinwardt", "Oriolus flavocinctus", "Psophodes olivaceus", "Burhinus grallarius", "Pitta versicolor"]},
+ {"id": "borneo", "country": "MY", "box": [4.3, 6.3, 116.0, 118.6], "species": ["Buceros rhinoceros", "Copsychus stricklandii", "Psilopogon duvaucelii", "Eurylaimus ochromalus", "Carpococcyx radiceus", "Rollulus rouloul", "Erythropitta ussheri"]},
+ {"id": "camargue", "country": "FR", "box": [43.3, 43.8, 4.1, 5.0], "species": ["Phoenicopterus roseus", "Egretta garzetta", "Motacilla flava", "Cettia cetti", "Himantopus himantopus", "Anas platyrhynchos", "Burhinus oedicnemus"]},
+ {"id": "pyrenees", "country": "FR", "box": [42.6, 43.1, -0.8, 1.6], "species": ["Fringilla coelebs", "Erithacus rubecula", "Periparus ater", "Prunella modularis", "Sylvia atricapilla", "Turdus merula", "Strix aluco"]},
+ {"id": "alps", "country": "FR", "box": [44.0, 45.6, 6.2, 7.4], "species": ["Nucifraga caryocatactes", "Anthus spinoletta", "Emberiza cia", "Phylloscopus bonelli", "Phoenicurus ochruros", "Poecile montanus", "Aegolius funereus"]},
+ {"id": "fontainebleau", "country": "FR", "box": [48.2, 48.7, 2.3, 3.0], "species": ["Parus major", "Phoenicurus phoenicurus", "Emberiza cirlus", "Dryocopus martius", "Alauda arvensis", "Gallinula chloropus", "Ardea cinerea"]},
+ {"id": "brittany", "country": "FR", "box": [47.8, 48.95, -5.2, -2.9], "species": ["Troglodytes troglodytes", "Larus argentatus", "Linaria cannabina", "Phylloscopus collybita", "Corvus corone", "Puffinus puffinus", "Haematopus ostralegus"]},
+ {"id": "corsica", "country": "FR", "box": [41.3, 43.05, 8.5, 9.6], "species": ["Corvus cornix", "Curruca melanocephala", "Carduelis corsicana", "Sitta whiteheadi", "Cyanistes caeruleus", "Otus scops", "Fulica atra"]},
+ {"id": "guiana", "country": "GF", "box": [3.5, 5.6, -54.0, -51.8], "species": ["Lipaugus vociferans", "Thraupis palmarum", "Turdus leucomelas", "Ramphastos tucanus", "Pitangus sulphuratus", "Psarocolius decumanus", "Glyphorynchus spirurus"], "wide": ["GF", "SR", "GY", "BR"]},
+ {"id": "reunion", "country": "RE", "box": [-21.4, -20.85, 55.2, 55.85], "species": ["Zosterops borbonicus", "Saxicola tectes", "Hypsipetes borbonicus", "Foudia madagascariensis", "Circus maillardi", "Terpsiphone bourbonnensis", "Aerodramus francicus"], "wide": ["RE", "MU", "MG"]},
+ {"id": "highlands", "country": "GB", "box": [56.6, 58.2, -6.0, -3.4], "species": ["Loxia curvirostra", "Phylloscopus trochilus", "Tetrao urogallus", "Sturnus vulgaris", "Anthus pratensis", "Numenius arquata", "Cuculus canorus"]},
+ {"id": "donana", "country": "ES", "box": [36.7, 37.4, -6.8, -5.8], "species": ["Plegadis falcinellus", "Hirundo rustica", "Acrocephalus scirpaceus", "Chlidonias hybrida", "Passer domesticus", "Ardea purpurea", "Chloris chloris"]},
+ {"id": "lapland", "country": "FI", "box": [67.5, 70.0, 23.0, 29.5], "species": ["Acanthis flammea", "Poecile cinctus", "Bucephala clangula", "Ficedula hypoleuca", "Turdus iliacus", "Tringa glareola", "Emberiza schoeniclus"]},
+ {"id": "everglades", "country": "US", "box": [25.1, 26.5, -81.8, -80.2], "species": ["Melanerpes carolinus", "Anhinga anhinga", "Quiscalus major", "Ardea alba", "Pandion haliaetus", "Setophaga pinus", "Antrostomus carolinensis"]},
+ {"id": "sonora", "country": "US", "box": [31.3, 32.6, -111.6, -109.0], "species": ["Toxostoma curvirostre", "Cardinalis cardinalis", "Corvus corax", "Melanerpes uropygialis", "Zenaida asiatica", "Callipepla gambelii", "Haemorhous mexicanus"]},
+ {"id": "smokies", "country": "US", "box": [35.3, 36.0, -84.0, -82.8], "species": ["Baeolophus bicolor", "Vireo solitarius", "Junco hyemalis", "Turdus migratorius", "Mniotilta varia", "Aegolius acadicus", "Antrostomus carolinensis"]},
+ {"id": "costarica", "country": "CR", "box": [9.9, 10.9, -84.9, -83.4], "species": ["Turdus grayi", "Psarocolius montezuma", "Amazilia tzacatl", "Cantorchilus modestus", "Ramphastos ambiguus", "Ramphocelus passerinii", "Psilorhinus morio"]},
+ {"id": "pantanal", "country": "BR", "box": [-20.5, -16.0, -58.0, -55.5], "species": ["Ortalis canicollis", "Anodorhynchus hyacinthinus", "Furnarius rufus", "Theristicus caerulescens", "Campylorhynchus turdinus", "Cercomacra melanaria", "Busarellus nigricollis"]},
+ {"id": "patagonia", "country": "CL", "box": [-44.0, -40.0, -74.0, -71.5], "species": ["Scelorchilus rubecula", "Turdus falcklandii", "Sephanoides sephaniodes", "Vanellus chilensis", "Aphrastura spinicauda", "Numenius hudsonicus", "Glaucidium nana"]},
+ {"id": "mara", "country": "KE", "box": [-1.8, 0.0, 34.8, 37.0], "species": ["Cinnyris venustus", "Cossypha semirufa", "Cisticola chiniana", "Crithagra striolata", "Laniarius major", "Bostrychia hagedash", "Turdus abyssinicus"]},
+ {"id": "madagascar", "country": "MG", "box": [-19.5, -18.2, 48.0, 49.0], "species": ["Hypsipetes madagascariensis", "Cinnyris sovimanga", "Terpsiphone mutata", "Dicrurus forficatus", "Newtonia brunneicauda", "Nesillas typica", "Asio madagascariensis"]},
+ {"id": "ghats", "country": "IN", "box": [9.5, 12.5, 75.8, 77.5], "species": ["Psilopogon viridis", "Pycnonotus jocosus", "Eudynamys scolopaceus", "Dicrurus paradiseus", "Dendrocitta vagabunda", "Leptocoma zeylonica", "Ninox scutulata"]},
+ {"id": "hokkaido", "country": "JP", "box": [42.8, 44.4, 143.0, 145.7], "species": ["Grus japonensis", "Larus schistisagus", "Corvus macrorhynchos", "Cygnus cygnus", "Gallinago hardwickii", "Horornis diphone", "Bubo blakistoni"]},
+ {"id": "taiwan", "country": "TW", "box": [23.5, 25.1, 120.7, 121.9], "species": ["Pycnonotus sinensis", "Psilopogon nuchalis", "Zosterops simplex", "Pomatorhinus musicus", "Dendrocitta formosae", "Otus lettia", "Caprimulgus affinis"]},
+ {"id": "newzealand", "country": "NZ", "box": [-43.0, -40.7, 171.0, 175.5], "species": ["Prosthemadera novaeseelandiae", "Zosterops lateralis", "Gallirallus australis", "Gerygone igata", "Rhipidura fuliginosa", "Haematopus unicolor", "Ninox novaeseelandiae"]},
+ {"id": "tasmania", "country": "AU", "box": [-43.7, -41.0, 145.0, 148.4], "species": ["Anthochaera paradoxa", "Platycercus caledonicus", "Corvus tasmanicus", "Malurus cyaneus", "Colluricincla harmonica", "Strepera fuliginosa", "Rhipidura albiscapa"]}
 ]

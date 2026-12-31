@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { AUDIBLE, activity, bestMonth, dawn, nightfall, pause, position, sunAltitude, utcOffset } from "../site/model.js";
 
 const places = JSON.parse(readFileSync(new URL("../site/data/places.json", import.meta.url)));
@@ -16,6 +16,8 @@ test("the sun is high at noon and low at midnight", () => {
 });
 test("Poland has summer time, Iceland has not", () => {
   assert.equal(utcOffset(by("bialowieza"), 5), 2); assert.equal(utcOffset(by("bialowieza"), 11), 1); assert.equal(utcOffset(by("iceland"), 5), 0);
+  const south = { utc: 12, summer: [10, 3] };
+  assert.equal(utcOffset(south, 0), 13); assert.equal(utcOffset(south, 11), 13); assert.equal(utcOffset(south, 6), 12);
 });
 test("migrants are silent when away", () => {
   for (const h of [0, 6, 12, 22]) {
@@ -46,7 +48,7 @@ test("every sound may be mixed and has its credit", () => {
   for (const s of places.flatMap(p => p.species)) { assert.ok(s.by && s.page.startsWith("https://") && /^(XC|IN)\d+$/.test(s.ref)); assert.match(s.licence, /creativecommons\.org/); assert.doesNotMatch(s.licence, /-nd/); }
 });
 test("northern places open in the season of song", () => {
-  for (const id of ["iceland", "bialowieza"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
+  for (const id of ["iceland", "bialowieza", "fontainebleau", "camargue", "highlands", "lapland"]) { const m = bestMonth(by(id)) + 1; assert.ok(m >= 4 && m <= 7, `${id} ${m}`); }
 });
 test("nightfall comes one hour after sunset", () => {
   assert.ok(Math.abs(nightfall(by("daintree"), 11) - 19.75) <= 0.5, String(nightfall(by("daintree"), 11)));
@@ -64,4 +66,10 @@ test("each animal keeps its hour", () => {
   more("borneo", "Megapomponia merula", 8, 18, 12);
   assert.ok(activity(bird("borneo", "Hylobates funereus"), 8, 22) < AUDIBLE);
   assert.ok(activity(bird("kruger", "Paraxerus cepapi"), 6, 22) < AUDIBLE);
+});
+test("every voice has its sound file, and a name in both languages", () => {
+  for (const s of places.flatMap(p => p.species)) assert.ok(s.fr && s.en && existsSync(new URL("../site/" + s.audio, import.meta.url)), s.latin);
+});
+test("every place has an area and a clock that fits its longitude", () => {
+  for (const p of places) assert.ok(p.area && Math.abs(p.utc - p.lon / 15) < 2, p.id);
 });
